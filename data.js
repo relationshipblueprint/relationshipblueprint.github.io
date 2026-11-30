@@ -234,4 +234,18 @@ export const articles            = [
         { slug: 'how-to-stop-fighting-with-your-partner', text: 'Keep reading: how to stop fighting with your partner and end the same fight for good.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of exact phrases for asking for what you need without starting a fight.' },
+    { slug: 'how-to-talk-about-intimacy-with-your-partner', title: 'How to talk to your partner about intimacy without making it awkward', query: 'how to talk to your partner about intimacy',
+      intro: 'Talking about closeness feels risky because it touches pride, rejection and love all at once. The couples who talk about it well treat it like any other hard topic: right moment, soft opening, honest and kind. Here is how.',
+      sections: [
+        { h: 'Have the talk outside the bedroom', p: ['The worst time to raise intimacy is in the moment, when a no feels like rejection and a suggestion feels like pressure. Choose a relaxed, private time with no expectation attached, like a walk or a quiet evening on the couch.'] },
+        { h: 'Open with the relationship, not the problem', p: ['Start from what is good: "I love being close to you, and I want us to feel even closer." When the talk begins with love, the rest of it sounds like an invitation instead of a complaint.'] },
+        { h: 'Speak for yourself only', p: ['Say what you feel and want, not what they do wrong: "I have been missing feeling close to you" lands very differently from "you never want me anymore." Your experience is the one thing they cannot argue with.'] },
+        { h: 'Ask questions and really listen', p: ['Make it a two-way talk: "How have you been feeling about us? Is there anything you would like more of, or less of?" Then listen without defending. Their answer is information, not a verdict.'] },
+        { h: 'Keep pressure out of it', p: ['Agree that the talk itself changes nothing tonight. When nobody has to perform or decide anything right away, both of you can be honest. Pressure kills openness; patience builds it.'] },
+        { h: 'Make it a normal topic, not a big event', p: ['One giant conversation is scary and easy to avoid. Short, regular check-ins work better: a few sentences after a good evening, a quick "how are we doing?" now and then. Normal topics get honest answers.'] } ],
+      related: [
+        { slug: 'how-to-ask-your-partner-for-more-affection', text: 'Keep reading: how to ask your partner for more affection without sounding needy.' },
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
+      products: ['cards'],
+      chapterNote: 'The book has exact phrases for the conversations couples find hardest to start.' },
 ];
