@@ -248,4 +248,18 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['cards'],
       chapterNote: 'The book has exact phrases for the conversations couples find hardest to start.' },
+    { slug: 'my-partner-doesnt-listen-to-me', title: 'My partner doesn\'t listen to me: what is really going on (and what to say)', query: 'my partner doesn\'t listen to me',
+      intro: 'Feeling unheard is exhausting, and it is rarely about ears. Most of the time the words land, but they arrive as blame, a task or a debate, so your partner defends instead of listens. Here is what is really happening on both sides, and how to get through.',
+      sections: [
+        { h: 'You said a feeling, they heard an accusation', p: ['You say: "I feel lonely in this relationship." They hear: "You are failing me." So they defend themselves instead of hearing you. Wrap the feeling in something they did right: "I love our evenings together, and I have been missing them. I need more of us." Same need, but now it is safe to hear.'] },
+        { h: 'You wanted comfort, they heard a problem to fix', p: ['You vent about your day and they jump to solutions. You feel brushed off; they feel helpful. They are not ignoring you, they are answering the wrong question. Say which conversation you are having: "I do not need this fixed. I just need you to hear how hard today was."'] },
+        { h: 'You repeated yourself, they heard nagging', p: ['By the third reminder, your partner has tuned out, and you feel invisible. Repetition teaches people the first ask does not count. Say it once, clearly, and ask them to say it back: "Can you tell me what you heard, so I know it landed?" One heard sentence beats five bounced ones.'] },
+        { h: 'They went quiet, you heard "I don\'t care"', p: ['Silence usually means overload, not indifference. Many people go quiet because they are afraid of saying the wrong thing. Make it sayable: "I can see this is a lot. Take a minute, I am not going anywhere." Quiet partners talk more when talking feels safe.'] },
+        { h: 'Timing is doing half the damage', p: ['A serious topic raised while they are cooking, driving or half asleep will not land, no matter how well you phrase it. Ask for the moment: "I need ten minutes of proper attention tonight. When works?" You are far more likely to be heard by a person who agreed to listen.'] },
+        { h: 'Show them what hearing looks like', p: ['People copy the listening they receive. Next time they talk, put the phone down and say back what you heard before you answer: "So the deadline moved and you are stressed." When your partner feels heard by you, they start hearing you.'] } ],
+      related: [
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' },
+        { slug: 'my-partner-ignores-me-what-to-do', text: 'Keep reading: what to do when your partner ignores you.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers how to feel heard on both sides, with phrases you can use word for word.' },
 ];
