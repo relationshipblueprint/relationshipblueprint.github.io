@@ -262,4 +262,18 @@ export const articles            = [
         { slug: 'my-partner-ignores-me-what-to-do', text: 'Keep reading: what to do when your partner ignores you.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers how to feel heard on both sides, with phrases you can use word for word.' },
+    { slug: 'how-to-rebuild-trust-in-a-relationship', title: 'How to rebuild trust in a relationship after it breaks', query: 'how to rebuild trust in a relationship',
+      intro: 'Trust does not come back with one apology or one promise. It comes back the way it broke: in small moments, repeated. Whether you broke it or you are the one deciding to stay, here is the path that actually works.',
+      sections: [
+        { h: 'If you broke it: own it completely', p: ['No explaining, no "but". A real apology for broken trust sounds like: "I did this. It hurt you. I understand why you do not trust me right now." Half-apologies reset the clock to zero.'] },
+        { h: 'Answer the questions, even the repeated ones', p: ['The hurt partner will ask the same things many times. That is not punishment, it is how a shocked mind checks that the story stays consistent. Answer patiently every time, or say: "I will always answer this. Ask as many times as you need."'] },
+        { h: 'Trade privacy for transparency, for a while', p: ['Trust regrows through evidence. Offer what the other person needs to feel safe: share your plans, check in, keep your word on small things. It is temporary scaffolding, not a life sentence, and it works.'] },
+        { h: 'If you were hurt: say what you need to heal', p: ['Your partner cannot guess what would help. Be specific: "I need you to text me when plans change" or "I need us to talk every Sunday about how we are doing." Clear requests give them a way to succeed.'] },
+        { h: 'Let the good moments count', p: ['Healing stalls when every warm moment gets met with "but remember what you did." You do not have to forget. You do have to let a kind Tuesday be a kind Tuesday, or there is nothing to rebuild toward.'] },
+        { h: 'Set a realistic timeline together', p: ['Rebuilding takes months, not weeks. Agree to review it openly every so often: "How are we doing? What is helping?" If the same wound keeps reopening with no progress, a couples counselor can help you both move.'] } ],
+      related: [
+        { slug: 'how-to-reconnect-after-an-argument', text: 'Keep reading: how to reconnect with your partner after an argument.' },
+        { slug: 'how-to-apologize-to-your-partner', text: 'Keep reading: how to apologize to your partner so it actually lands.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers repair conversations in depth, with exact phrases for both partners.' },
 ];
