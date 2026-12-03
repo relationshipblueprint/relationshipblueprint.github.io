@@ -276,4 +276,18 @@ export const articles            = [
         { slug: 'how-to-apologize-to-your-partner', text: 'Keep reading: how to apologize to your partner so it actually lands.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers repair conversations in depth, with exact phrases for both partners.' },
+    { slug: 'how-to-stop-bringing-up-the-past-in-arguments', title: 'How to stop bringing up the past in arguments', query: 'how to stop bringing up the past in arguments',
+      intro: 'The fight starts about the dishes and ends about something from three years ago. Dragging the past in feels justified in the moment and quietly destroys every argument it touches. Here is how to stop, whichever side you are on.',
+      sections: [
+        { h: 'Understand why the past keeps coming up', p: ['Old hurts resurface because they were never fully resolved. The past is not ammunition, it is unfinished business. If the same old story keeps appearing in new fights, that story needs its own conversation, in calm, not in crossfire.'] },
+        { h: 'Fight about one thing at a time', p: ['The moment you hear "and another thing...", the argument is lost. Catch yourself and name the rule: "I want to solve this. Let us stay on tonight, and I promise we can talk about the rest after." One fight, one topic.'] },
+        { h: 'Give the old wound its own appointment', p: ['If something from the past still stings, bring it up on purpose, not mid-fight: "There is something old that still hurts me, and I want us to talk about it properly this weekend." A hurt that gets heard stops hijacking other arguments.'] },
+        { h: 'If your partner does it: hear the message under the history', p: ['When they drag in the past, they are usually saying "this still hurts and you have not made it right." Arguing about whether they are allowed to mention it never works. Try: "You are right that I never properly fixed that. Can we talk about it now?"'] },
+        { h: 'Call a reset when it derails', p: ['Either of you can stop the slide: "We are in the past again. I do not want to fight about everything, I want to fix this one thing. Reset?" A shared word for it, agreed in calm times, makes the reset easy to accept.'] },
+        { h: 'Close fights properly so they stay closed', p: ['The past keeps returning when fights end with silence instead of resolution. End each one with a small agreement: what each of you will do differently. A fight that ends with a plan rarely needs a sequel.'] } ],
+      related: [
+        { slug: 'how-to-stop-fighting-with-your-partner', text: 'Keep reading: how to stop fighting with your partner and end the same fight for good.' },
+        { slug: 'how-to-rebuild-trust-in-a-relationship', text: 'Keep reading: how to rebuild trust in a relationship after it breaks.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers how to end recurring fights, with exact phrases you can use tonight.' },
 ];
