@@ -290,4 +290,18 @@ export const articles            = [
         { slug: 'how-to-rebuild-trust-in-a-relationship', text: 'Keep reading: how to rebuild trust in a relationship after it breaks.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers how to end recurring fights, with exact phrases you can use tonight.' },
+    { slug: 'my-partner-is-always-on-their-phone', title: 'My partner is always on their phone: what to do about it', query: 'my partner is always on their phone',
+      intro: 'You are not competing with a phone, you are competing with everything on it. Snatching it or sulking never works. What works is making real life easier to choose than the screen, one small agreement at a time.',
+      sections: [
+        { h: 'Say what you miss, not what they do wrong', p: ['"You are always on that thing" starts a defense, not a conversation. Lead with the wish: "I miss talking to you in the evenings. Can we have some phone-free time together?" People put the phone down for an invitation, not an accusation.'] },
+        { h: 'Pick your moment', p: ['Do not raise it while they are mid-scroll: their attention is gone and your frustration is high. Choose a calm, connected moment and keep it short: "Can I mention something that has been bothering me? It is about us, not about your phone."'] },
+        { h: 'Agree on small phone-free zones', p: ['Big bans fail. Tiny rules stick: no phones at the table, phones in a basket for the first hour after work, no screens in bed. One or two zones you both agree on beat a rulebook nobody follows.'] },
+        { h: 'Make the alternative genuinely good', p: ['Phones win empty evenings by default. Plan small things worth looking up for: a walk after dinner, a card game, cooking something new together, a proper conversation starter. Connection has to be on offer before it can compete.'] },
+        { h: 'Check your own screen first', p: ['If your phone habits are similar, say so: "I do it too, and I do not like what it is doing to us. Can we fix it together?" A shared problem gets teamwork. A one-sided complaint gets a counterattack.'] },
+        { h: 'Notice what the scrolling might be covering', p: ['Heavy scrolling is sometimes avoidance: stress, boredom or distance in the relationship. If the phone use came with a colder mood overall, ask about that too: "You seem far away lately. How are you doing, really?"'] } ],
+      related: [
+        { slug: 'my-partner-ignores-me-what-to-do', text: 'Keep reading: what to do when your partner ignores you.' },
+        { slug: 'how-to-ask-your-partner-for-more-affection', text: 'Keep reading: how to ask your partner for more affection without sounding needy.' } ],
+      products: ['cards'],
+      chapterNote: 'The book has exact phrases for raising the phone issue without a fight.' },
 ];
