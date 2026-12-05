@@ -304,4 +304,18 @@ export const articles            = [
         { slug: 'how-to-ask-your-partner-for-more-affection', text: 'Keep reading: how to ask your partner for more affection without sounding needy.' } ],
       products: ['cards'],
       chapterNote: 'The book has exact phrases for raising the phone issue without a fight.' },
+    { slug: 'how-to-deal-with-a-jealous-partner', title: 'How to deal with a jealous partner (without a fight or a cage)', query: 'how to deal with a jealous partner',
+      intro: 'Jealousy is fear wearing an angry costume. Handled badly it becomes control; handled well it becomes a conversation about feeling secure. Here is how to respond, whichever side of it you are on.',
+      sections: [
+        { h: 'Hear the fear under the accusation', p: ['"Where were you? Who were you texting?" usually means "I am scared of losing you." Answer the fear, not just the question: "I love you, I am not going anywhere, and I want you to feel that." Reassurance reaches the place suspicion cannot.'] },
+        { h: 'Reassure with specifics, not slogans', p: ['"You have nothing to worry about" bounces off. Specifics land: "I had dinner with Sam, we talked about his new job, and I was home by nine because I wanted to see you." Ordinary detail is what an anxious mind actually needs.'] },
+        { h: 'Set boundaries around behavior, not feelings', p: ['Jealousy is a feeling, and feelings are allowed. Checking your phone, reading your messages or banning friends is behavior, and that needs a kind, firm line: "I want you to feel secure, and I also need my privacy respected. Let us find a way to have both."'] },
+        { h: 'Do not shrink your life to manage their fear', p: ['Canceling plans and cutting off friends feels like peace, but it teaches the jealousy that pressure works, and it grows. Stay loving, stay firm: keep your friendships and keep reassuring. Security built on a cage never lasts.'] },
+        { h: 'If you are the jealous one: say it as a feeling', p: ['Accusing pushes your partner away, which is the thing you fear. Try ownership instead: "I noticed I feel jealous when you talk about your coworker. It is my insecurity, and I could use some reassurance." That gets you comfort instead of conflict.'] },
+        { h: 'Rebuild security with small rituals', p: ['Jealousy shrinks when connection is reliable: a proper hello when you reunite, a text in the middle of the day, a weekly date that does not move. Predictable closeness is the long-term cure. If jealousy is constant or controlling, a couples counselor can help.'] } ],
+      related: [
+        { slug: 'how-to-rebuild-trust-in-a-relationship', text: 'Keep reading: how to rebuild trust in a relationship after it breaks.' },
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers insecurity and reassurance, with exact phrases for both partners.' },
 ];
