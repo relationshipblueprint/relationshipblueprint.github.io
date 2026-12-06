@@ -318,4 +318,18 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers insecurity and reassurance, with exact phrases for both partners.' },
+    { slug: 'how-to-keep-the-spark-alive', title: 'How to keep the spark alive in a long-term relationship', query: 'how to keep the spark alive in a long-term relationship',
+      intro: 'The spark does not die because love fades. It dies because ordinary life fills every gap where closeness used to happen. The good news: closeness is built from small, repeatable moves, and you can start this week.',
+      sections: [
+        { h: 'Stop waiting for the spark to arrive', p: ['Early romance felt effortless because everything was new. Long love works differently: the spark is made, not found. Expecting it to appear on its own is what leaves couples feeling like roommates. Treat closeness as something you build, and it stops feeling like a loss.'] },
+        { h: 'Protect a small daily ritual', p: ['Couples who stay close usually have one tiny habit that happens almost every day: a real kiss goodbye, ten minutes on the couch with no phones, a proper hello before anything else. Small and daily beats grand and rare, because it keeps the connection warm between the big moments.'] },
+        { h: 'Keep asking, keep learning', p: ['Long relationships tempt you to assume you know everything about your partner. You do not, because people keep changing. Ask something real now and then: "What has been on your mind lately?" or "What is one thing you would love more of from me?" Curiosity is attractive and it keeps you both interesting.'] },
+        { h: 'Flirt on purpose', p: ['Flirting is not only for the beginning. A compliment out of nowhere, a text in the middle of the day, a hand on the back while you pass each other. It signals "I still choose you" in a way chores and logistics never do. Do it when you do not want anything, and it lands even harder.'] },
+        { h: 'Make time for novelty together', p: ['New experiences create the same buzz that falling in love did. It does not need to be expensive: a new walking route, a class, a dish you have never cooked, a day trip with no plan. Doing something unfamiliar together gives you something to talk about and something to feel.'] },
+        { h: 'Talk about the distance early', p: ['When closeness dips, most couples wait until it feels like a crisis. Say it while it is small: "I have missed you lately. Can we plan a night that is just ours?" Naming a small gap keeps it small, and asking for closeness is far easier than repairing resentment.'] } ],
+      related: [
+        { slug: 'how-to-ask-your-partner-for-more-affection', text: 'Keep reading: how to ask your partner for more affection without sounding needy.' },
+        { slug: 'how-to-talk-about-intimacy-with-your-partner', text: 'Keep reading: how to talk to your partner about intimacy without making it awkward.' } ],
+      products: ['cards'],
+      chapterNote: 'The book is full of conversation starters and small rituals for staying close.' },
 ];
