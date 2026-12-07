@@ -332,4 +332,18 @@ export const articles            = [
         { slug: 'how-to-talk-about-intimacy-with-your-partner', text: 'Keep reading: how to talk to your partner about intimacy without making it awkward.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of conversation starters and small rituals for staying close.' },
+    { slug: 'how-to-stop-being-defensive', title: 'How to stop being defensive in a relationship (and what to say instead)', query: 'how to stop being defensive in a relationship',
+      intro: 'Defensiveness feels like protecting yourself. To your partner it looks like nothing they say ever lands. The habit is learnable in both directions: here is how to catch it in yourself, and how to get through to a partner who does it.',
+      sections: [
+        { h: 'Notice the first move: explaining', p: ['Defensiveness rarely starts with shouting. It starts with a fast explanation of why you did what you did. The moment you feel the urge to explain before you understand, that is the signal. Slow down and let one sentence of their side in before you answer.'] },
+        { h: 'Swap "but" for "and"', p: ['"I did the dishes, but you never notice" cancels everything before the but. Try "I did the dishes, and I hear that the kitchen still felt messy to you." Both things can be true. "And" lets you keep your truth without deleting theirs.'] },
+        { h: 'Ask for the version you can hear', p: ['You are allowed to say how feedback lands: "I want to hear this, and I do better with one thing at a time. Can you tell me the main one?" That is not dodging, it is making the conversation possible. Defensiveness shrinks when you are not drowning.'] },
+        { h: 'Take the small percent that is true', p: ['Almost every complaint has a grain of truth in it. Find that grain and own it out loud: "You are right that I was short with you this morning." Agreeing with the true part ends most fights in seconds, because there is nothing left to push against.'] },
+        { h: 'If your partner is the defensive one', p: ['Stop leading with what they did wrong. Lead with what you feel: "I felt alone at dinner" is harder to argue with than "you ignored me all night". Then pause and let them respond before you add more. A person who is not cornered stops defending.'] },
+        { h: 'Repair the moment it happens', p: ['You will slip, probably tonight. When you hear your own voice getting defensive, name it: "I am defending myself instead of listening. Give me a second, I want to hear you." Naming it out loud is what turns a habit into a choice.'] } ],
+      related: [
+        { slug: 'how-to-stop-fighting-with-your-partner', text: 'Keep reading: how to stop fighting with your partner and end the same fight for good.' },
+        { slug: 'my-partner-doesnt-listen-to-me', text: 'Keep reading: what to do when your partner does not listen to you.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers defensiveness and how to answer without attacking back, with exact phrases.' },
 ];
