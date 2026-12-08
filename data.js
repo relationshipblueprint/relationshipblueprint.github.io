@@ -346,4 +346,18 @@ export const articles            = [
         { slug: 'my-partner-doesnt-listen-to-me', text: 'Keep reading: what to do when your partner does not listen to you.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers defensiveness and how to answer without attacking back, with exact phrases.' },
+    { slug: 'how-to-set-boundaries-with-your-partner', title: 'How to set boundaries with your partner (without it sounding like an ultimatum)', query: 'how to set boundaries with your partner',
+      intro: 'A boundary is not a punishment or a threat to leave. It is a clear line about what you need to stay warm and open in the relationship. Said well, it makes closeness easier, not harder.',
+      sections: [
+        { h: 'Start with what a boundary is not', p: ['A boundary is not "you have to stop doing that" and it is not a test your partner has to pass. It is a statement about you: what you will do, what you can accept, what you need to feel safe. That shift alone changes how it lands.'] },
+        { h: 'Name the need before the rule', p: ['The rule without the reason sounds like control. Lead with the need: "I need some quiet when I get home from work so I can be good company." Then the request makes sense: "Can we leave the big talks for after dinner?"'] },
+        { h: 'Use "I" and keep it short', p: ['One or two sentences is enough. "I am not comfortable lending money without us deciding together first" is a complete boundary. Long explanations invite negotiation of every clause, and the point gets lost.'] },
+        { h: 'Say what you will do, not what they must do', p: ['You cannot control your partner, only your own part. "If a conversation turns into shouting, I will take a break and come back in an hour" is a boundary you can actually keep. A demand they can refuse is not.'] },
+        { h: 'Expect discomfort and hold steady', p: ['A new boundary often gets a reaction, sometimes an unfair one. Stay kind and repeat the same sentence: "I hear you, and this is still what I need." Calm repetition is what makes a boundary real. Explaining harder rarely is.'] },
+        { h: 'Keep boundaries small and mutual', p: ['You do not need ten. Two or three that matter, said clearly and kept, change a relationship more than a long list. And ask for theirs: "What do you need from me that you have not said?" Boundaries work best when both people have some.'] } ],
+      related: [
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' },
+        { slug: 'how-to-handle-in-laws-as-a-couple', text: 'Keep reading: how to handle in-laws as a couple without turning on each other.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers how to ask for what you need and hold a line kindly, with exact phrases.' },
 ];
