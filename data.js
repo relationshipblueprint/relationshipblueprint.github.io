@@ -360,4 +360,18 @@ export const articles            = [
         { slug: 'how-to-handle-in-laws-as-a-couple', text: 'Keep reading: how to handle in-laws as a couple without turning on each other.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers how to ask for what you need and hold a line kindly, with exact phrases.' },
+    { slug: 'how-to-make-your-partner-feel-loved', title: 'How to make your partner feel loved and appreciated', query: 'how to make your partner feel loved',
+      intro: 'Most people are loved far more than they feel loved. The gap is rarely the size of the love, it is the way it gets shown. These are the small, repeatable things that make a partner actually feel it, especially after years together.',
+      sections: [
+        { h: 'Find out what "loved" means to them', p: ['The way you want to be loved is not always the way they do. Ask plainly: "What makes you feel most loved by me? What could I do more of?" The answer is often surprisingly small and specific: a cup of tea made without asking, a text in the afternoon, being listened to without advice.'] },
+        { h: 'Small and often beats big and rare', p: ['One grand gesture a year does not carry a relationship. Ten seconds of real attention every day does: a proper kiss goodbye, a hand on the back while you pass, looking up when they walk in the room. Small things repeated say "you are still my person" far more convincingly than a surprise weekend.'] },
+        { h: 'Say the specific thank you', p: ['"Thanks for everything" disappears. "Thank you for handling the bills this month, I know that is boring work" lands, because it proves you noticed. Name the thing, then name what it meant to you. Appreciation that is specific cannot be mistaken for politeness.'] },
+        { h: 'Notice the invisible work', p: ['Remembering birthdays, planning meals, booking the appointment, noticing the milk is out: a lot of love is admin nobody sees. Say it out loud now and then: "I know you keep all of this running. I do not take it for granted." Being seen is often what people mean by feeling loved.'] },
+        { h: 'Be on their side out loud', p: ['Back them in front of other people, even in small things: "That is a good idea" when they suggest something, "we will handle it" when family pushes. Knowing their partner is in their corner changes how a person carries the rest of their life.'] },
+        { h: 'Ask one useful question a week', p: ['"What would make this week easier for you?" then do one thing from the answer. It costs a sentence and it tells your partner their load is your business too. Over months, that habit does more for closeness than any conversation about the relationship.'] } ],
+      related: [
+        { slug: 'how-to-ask-your-partner-for-more-affection', text: 'Keep reading: how to ask your partner for more affection without sounding needy.' },
+        { slug: 'how-to-keep-the-spark-alive', text: 'Keep reading: how to keep the spark alive in a long-term relationship.' } ],
+      products: ['cards'],
+      chapterNote: 'The book is full of everyday phrases and small rituals that keep a long relationship warm.' },
 ];
