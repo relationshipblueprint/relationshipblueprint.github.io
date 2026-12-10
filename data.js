@@ -374,4 +374,18 @@ export const articles            = [
         { slug: 'how-to-keep-the-spark-alive', text: 'Keep reading: how to keep the spark alive in a long-term relationship.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of everyday phrases and small rituals that keep a long relationship warm.' },
+    { slug: 'how-to-support-your-partner-through-a-hard-time', title: 'How to support your partner through a hard time', query: 'how to support your partner through a hard time',
+      intro: 'Illness, a lost job, a death in the family, a parent who needs care: hard seasons are where a long relationship is either felt or found wanting. You do not need the right words. You need a few steady habits, and to stay after the first week.',
+      sections: [
+        { h: 'Ask what kind of support they want', p: ['The same question that saves ordinary arguments saves hard seasons: "Do you want me to help fix something, or do you want me to just sit with you?" Some days they need a plan, some days they need company. Asking takes ten seconds and prevents weeks of doing the wrong helpful thing.'] },
+        { h: 'Show up in practical ways', p: ['Support is often unglamorous: driving to appointments, taking over dinner, handling the phone calls they cannot face, sitting in the waiting room. You do not have to feel useful. Doing one concrete thing is worth more than a hundred encouraging sentences.'] },
+        { h: 'Do not rush them through it', p: ['"Look on the bright side" and "everything happens for a reason" tell a hurting person to hurry up and feel better. Instead: "This is awful. I am not going anywhere." Being allowed to be sad without being corrected is one of the kindest things a partner can offer.'] },
+        { h: 'Say the steady sentence', p: ['When someone is scared, what helps is not a promise that it will be fine, but that they are not alone: "We will handle this together, whatever it turns out to be." Say it plainly, and say it again on the bad days.'] },
+        { h: 'Keep some ordinary life going', p: ['Hard seasons swallow everything. Keep one normal thing: the Friday takeaway, the evening walk, the show you both watch. Not to pretend nothing is wrong, but because a small piece of ordinary life is what makes the rest survivable.'] },
+        { h: 'Stay after the first week, and look after yourself', p: ['Support usually arrives in the first days and fades by the third week, exactly when it gets hardest. Put a reminder to ask again later. And keep your own rest and your own people: you cannot carry someone for months if you run yourself down in the first fortnight.'] } ],
+      related: [
+        { slug: 'how-to-make-your-partner-feel-loved', text: 'Keep reading: how to make your partner feel loved and appreciated.' },
+        { slug: 'my-partner-doesnt-listen-to-me', text: 'Keep reading: what to do when your partner does not listen to you.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book has phrases for the conversations that happen when life gets hard.' },
 ];
