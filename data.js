@@ -388,4 +388,18 @@ export const articles            = [
         { slug: 'my-partner-doesnt-listen-to-me', text: 'Keep reading: what to do when your partner does not listen to you.' } ],
       products: ['workbook'],
       chapterNote: 'The book has phrases for the conversations that happen when life gets hard.' },
+    { slug: 'how-to-deal-with-a-critical-partner', title: 'How to deal with a partner who criticizes you (without shutting down)', query: 'how to deal with a partner who criticizes you',
+      intro: 'After a few years together, small comments can start to feel like a running verdict: the way you load the dishwasher, the way you tell a story, the way you spend a Sunday. Here is how to hear what is fair, refuse what is not, and change the pattern if you are the one doing the criticizing.',
+      sections: [
+        { h: 'Separate the complaint from the delivery', p: ['A criticism often carries one fair point wrapped in an unfair tone. Try to catch the point without accepting the tone: "I hear that the kitchen matters to you. I do not want to be spoken to like that." You can take the message and still refuse the manner.'] },
+        { h: 'Do not defend in the first ten seconds', p: ['The fastest way to make criticism constant is to argue with every piece of it. Let one land: "That is fair, I did leave it again." Agreeing with the true part usually ends the exchange. Defending all of it guarantees the next round.'] },
+        { h: 'Ask for the specific request', p: ['Criticism describes you; a request describes the thing. Move the conversation there: "What would you like me to do differently?" If the answer is still a general verdict ("be more considerate"), ask for one example from this week.'] },
+        { h: 'Set a limit on how it is said', p: ['You can be open to feedback and still refuse contempt: no name-calling, no "you always", no doing it in front of other people. Say it in a calm moment, not mid-argument: "I want to hear you. I shut down when it comes as a verdict about who I am."'] },
+        { h: 'If you are the critical one, turn it into a wish', p: ['Criticism is a need that came out as a complaint about their character. Before you speak, change the sentence: "You never help" becomes "I need a hand with the bins on Tuesdays." A wish can be granted. A verdict can only be defended against.'] },
+        { h: 'Rebalance with what is going right', p: ['If most of your comments are corrections, your partner hears nothing but failure, and people stop trying. Say the good things out loud too, specifically and often: "That was a good call" or "Thank you for handling that." It is not flattery, it is the other half of the feedback.'] } ],
+      related: [
+        { slug: 'how-to-stop-being-defensive', text: 'Keep reading: how to stop being defensive in a relationship.' },
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers criticism and how to ask for a change without turning it into a verdict.' },
 ];
