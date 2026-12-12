@@ -402,4 +402,18 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers criticism and how to ask for a change without turning it into a verdict.' },
+    { slug: 'how-to-stop-keeping-score-in-a-relationship', title: 'How to stop keeping score in your relationship', query: 'keeping score in a relationship',
+      intro: 'You did the dishes, so they owe you a quiet evening. They forgot the anniversary, so you get a free pass to be cold. Scorekeeping feels fair in the moment and quietly turns a marriage into an account nobody wants to be in debt to.',
+      sections: [
+        { h: 'Notice the ledger first', p: ['Most scorekeeping is silent: a tally of who called whose mother, who got up in the night, who apologized first. You cannot stop what you cannot see. This week, notice the moment you think "after everything I do" and treat that sentence as information, not as evidence.'] },
+        { h: 'Hear what the tally is asking for', p: ['Keeping score is usually a bid to be seen: "I am carrying more than you notice." Say that instead of the invoice: "I have been doing most of the evenings lately and I am worn out. I need you to take two of them." A need can be met. A debt can only be collected.'] },
+        { h: 'Trade whole areas instead of counting units', p: ['Matching dish for dish never ends. Divide by area instead: one of you owns the kitchen, the other owns the laundry and the bins, completely, including noticing. Whole areas remove the daily accounting, which is where the resentment actually lives.'] },
+        { h: 'Let fairness change with the season', p: ['Fair is not a fixed 50/50. When one of you is ill, working nights or caring for a parent, the split shifts, and it shifts back later. Say the season out loud: "This is a heavy six months for you. I will carry more, and we will rebalance in spring."'] },
+        { h: 'If you feel owed, ask directly', p: ['"I have had a rough week, can you take dinner tonight?" works far better than silent accounting followed by irritation when they do not guess. Asking is not weakness. It is the thing scorekeeping was trying to do badly.'] },
+        { h: 'Clear the old ledger once', p: ['You cannot stop scoring while the backlog sits there. Have one conversation: what each of you has been carrying, what felt unseen, and what you both want from here. Then agree to start from now, with no back-invoices. Old scores are the reason new ones keep getting added.'] } ],
+      related: [
+        { slug: 'how-to-ask-your-partner-for-help-with-chores', text: 'Keep reading: how to ask your partner for help with chores without nagging.' },
+        { slug: 'how-to-stop-bringing-up-the-past-in-arguments', text: 'Keep reading: how to stop bringing up the past in arguments.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers fair splits and the conversations that clear old resentments.' },
 ];
