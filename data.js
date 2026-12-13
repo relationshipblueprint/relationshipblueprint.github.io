@@ -416,4 +416,18 @@ export const articles            = [
         { slug: 'how-to-stop-bringing-up-the-past-in-arguments', text: 'Keep reading: how to stop bringing up the past in arguments.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers fair splits and the conversations that clear old resentments.' },
+    { slug: 'my-partner-always-has-to-be-right', title: 'My partner always has to be right: what to do about it', query: 'partner always has to be right',
+      intro: 'It is never the fact itself. It is the way every disagreement ends with you conceding, apologizing, or going quiet to keep the peace. Living with someone who has to be right is exhausting, and it is changeable, if you stop arguing the facts and start naming the pattern.',
+      sections: [
+        { h: 'See what winning is doing for them', p: ['Being wrong feels unsafe to some people: it lands as shame, not as information. So they defend every point, even small ones. Understanding that does not excuse it. It tells you what you are dealing with, which is fear, not a debate about who remembered the appointment correctly.'] },
+        { h: 'Stop arguing the facts, name the pattern', p: ['Winning the fact-check rarely helps. Step back and describe what keeps happening: "Every time we disagree, one of us has to lose. I do not want to live like that." That conversation is about the two of you, not about the receipt or the date.'] },
+        { h: 'Let the small facts go on purpose', p: ['Save your energy. If they want to be right about which road is faster, let them have it, without resentment and without a scorecard. Not every wrong needs correcting. The point is to hold the line where it matters: money, family, how you are spoken to.'] },
+        { h: 'Use something outside the two of you', p: ['Facts that live in a third place end fewer fights than you would think, but they end the ones that repeat: check the map, the bank app, the message, together. "Let us look" is a neutral sentence, and neutral is what a person defending their rightness can usually accept.'] },
+        { h: 'Say what it costs you', p: ['The real damage is not the arguing, it is that you stop saying things. Tell them plainly: "I have started keeping quiet because it is not worth the fight, and I do not like who that is making me." That is the sentence that reaches people who cannot hear "you are being stubborn".'] },
+        { h: 'If it never bends, get help', p: ['When being right comes with contempt, name-calling or rewriting what happened until you doubt yourself, that is beyond a communication habit. A couples counselor can work with the pattern in the room. If you feel small and careful all the time, talk to someone on your own as well.'] } ],
+      related: [
+        { slug: 'how-to-stop-being-defensive', text: 'Keep reading: how to stop being defensive in a relationship.' },
+        { slug: 'how-to-deal-with-a-critical-partner', text: 'Keep reading: how to deal with a partner who criticizes you.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers arguments that go in circles, with phrases that break the loop.' },
 ];
