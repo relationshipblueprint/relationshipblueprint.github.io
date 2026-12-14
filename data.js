@@ -430,4 +430,18 @@ export const articles            = [
         { slug: 'how-to-deal-with-a-critical-partner', text: 'Keep reading: how to deal with a partner who criticizes you.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers arguments that go in circles, with phrases that break the loop.' },
+    { slug: 'how-to-talk-to-your-partner-about-their-health', title: 'How to talk to your partner about their health (without sounding like a doctor)', query: 'how to talk to your partner about their health',
+      intro: 'You have watched the cough that will not go, the skipped checkups, the glass that has become a habit. Bringing it up is one of the kindest things a partner can do, and one of the easiest to get wrong. The trick is to lead with fear and love, not with a list of faults.',
+      sections: [
+        { h: 'Say why you are bringing it up', p: ['Start with the feeling behind it, not the behavior: "I am bringing this up because I love you and I am worried." A partner who hears fear can listen. A partner who hears a list of what they are doing wrong starts defending, and the conversation is over before the point lands.'] },
+        { h: 'Pick a calm, private moment', p: ['Never in front of the kids, never in the middle of an argument, never as they are walking out of the door. Choose a quiet hour, say at the start what you want to talk about, and keep it short: "I want to say something because I care about you. Can we talk for ten minutes?"'] },
+        { h: 'Describe what you see, not who they are', p: ['"You never take care of yourself" is a verdict. "I have noticed you are tired all the time and you have not had a checkup in years" is an observation. One invites a fight about character. The other invites an actual conversation about a body.'] },
+        { h: 'Ask what they think before you advise', p: ['Health is one of the places people most need to keep their dignity. Ask: "Have you noticed it too? What do you make of it?" They may already be worried and hiding it. Listening first also makes it their decision, which is the only kind that lasts.'] },
+        { h: 'Make it easy, and do it with them', p: ['Offer concrete company rather than instructions: "I will book mine at the same time, we can go together" or "Let me drive you." Practical help moves people further than reminders, and doing it together removes the feeling of being managed.'] },
+        { h: 'Expect a no, and leave the door open', p: ['You cannot make an adult see a doctor. If they refuse, say your part once, calmly, and stop: "I have said my bit because I love you. I will not nag, and I am here when you want to talk about it." Then bring it up again later, gently. If it is serious, ask a doctor or a family member you both trust for help rather than escalating alone.'] } ],
+      related: [
+        { slug: 'how-to-support-your-partner-through-a-hard-time', text: 'Keep reading: how to support your partner through a hard time.' },
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book has phrases for the conversations that are hardest to start.' },
 ];
