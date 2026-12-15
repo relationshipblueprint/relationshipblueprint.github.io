@@ -444,4 +444,18 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['workbook'],
       chapterNote: 'The book has phrases for the conversations that are hardest to start.' },
+    { slug: 'how-to-handle-stepchildren-as-a-couple', title: 'How to handle stepchildren as a couple (without taking sides)', query: 'how to deal with stepchildren as a couple',
+      intro: 'Stepfamilies do not blend by themselves. They are built slowly, by two adults who agree in private and then speak with one voice. Most of the damage in stepfamilies comes from the couple splitting, not from the children.',
+      sections: [
+        { h: 'Agree the rules between the two of you first', p: ['Never work out house rules in front of the kids. Decide in private: bedtime, screens, homework, what happens when a child is rude to your partner. Then the parent delivers it. A stepfamily with two adults improvising in front of children gives everyone something to play against each other.'] },
+        { h: 'Let the parent lead the discipline', p: ['It is unfair to ask a step-parent to enforce rules they did not set, and it is unfair to a child to be disciplined by someone they have not learned to trust yet. The biological parent handles the hard calls; the step-parent builds the relationship first. Authority follows affection, not the other way round.'] },
+        { h: 'Do not compete with the other household', p: ['You cannot control what happens at the other parent’s house, and fighting about it in front of the children puts them in the middle of a war they did not start. Keep your rules in your home, calmly, and let the children see that two different houses can both be safe.'] },
+        { h: 'Expect loyalty conflicts and do not make them choose', p: ['A child who is happy with you may feel they are betraying their other parent. That is normal, and it passes faster when nobody asks them to pick a side. Never ask a child to keep secrets from their other parent, and never say a bad word about them in front of the kids.'] },
+        { h: 'Protect the couple, not just the children', p: ['Stepfamilies often put every hour into the children and leave the marriage running on empty, which is exactly what breaks the family up. Keep one evening a week that belongs to the two of you, and keep talking about the house rules as a team rather than as two tired people in a corridor.'] },
+        { h: 'Go slow, and get help if you are stuck', p: ['Closeness with a stepchild is earned in small moments over years, not demanded at the wedding. Do not insist on being called mum or dad. If the same fight about the children repeats every week, a counselor who works with stepfamilies can help you both find a way through before the resentment settles.'] } ],
+      related: [
+        { slug: 'how-to-handle-in-laws-as-a-couple', text: 'Keep reading: how to handle in-laws as a couple without turning on each other.' },
+        { slug: 'how-to-set-boundaries-with-your-partner', text: 'Keep reading: how to set boundaries with your partner.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book covers family talks and big decisions, with exact phrases you can use.' },
 ];
