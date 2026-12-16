@@ -458,4 +458,18 @@ export const articles            = [
         { slug: 'how-to-set-boundaries-with-your-partner', text: 'Keep reading: how to set boundaries with your partner.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers family talks and big decisions, with exact phrases you can use.' },
+    { slug: 'my-partner-works-too-much', title: 'My partner works too much: how to say it without an ultimatum', query: 'partner works too much',
+      intro: 'You are not asking them to give up their career. You are asking not to be the last item on a list that never ends. Said as a complaint about hours, it turns into a fight about money and ambition. Said as what it actually is, loneliness, it has a chance.',
+      sections: [
+        { h: 'Talk about the feeling, not the clock', p: ['"You are always at work" invites a defence about deadlines and bills. Try what is underneath: "I miss you. Most evenings I am on my own and I have stopped expecting you." A partner can argue with hours. It is much harder to argue with your loneliness.'] },
+        { h: 'Ask about the why before the how much', p: ['Long hours are sometimes ambition, sometimes fear of losing the job, sometimes an escape from something at home. Ask honestly: "Is this a season at work, or is this how you want things to be?" The answer decides whether you are solving a schedule or something bigger.'] },
+        { h: 'Ask for a specific slot, not more time', p: ['"I want more time with you" is easy to agree with and easy to lose. "Thursday evenings are ours, no laptop" is testable. One protected, repeated slot does more than a vague promise of balance, because it survives the busy weeks.'] },
+        { h: 'Do not punish with coldness', p: ['The silent treatment and the pointed sigh teach a partner that coming home is another job. Say it plainly instead: "I am not angry that you work hard. I am tired of being alone in the evenings." Straight words invite a plan. Coldness invites a fight.'] },
+        { h: 'Name the load you are carrying alone', p: ['When one partner works late, the other quietly absorbs the house, the children, the appointments and the remembering. That is the part that turns into resentment. Say it: "I am running the house alone most nights, and I need that acknowledged, not just fixed."'] },
+        { h: 'If nothing changes, say what you need', p: ['After a few honest conversations with no movement, be clear without threatening: "I cannot keep living like this. I need us to make a real change, and I would rather do it with you than around you." If the pattern is years old, a couples counselor can help you both hear it before it becomes a decision.'] } ],
+      related: [
+        { slug: 'how-to-stop-keeping-score-in-a-relationship', text: 'Keep reading: how to stop keeping score in your relationship.' },
+        { slug: 'my-partner-is-always-on-their-phone', text: 'Keep reading: what to do when your partner is always on their phone.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book has exact phrases for asking for time without starting a fight about work.' },
 ];
