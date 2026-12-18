@@ -22,7 +22,7 @@ a{color:inherit}
 .pill.warn{background:#7a4410}
 .pill.bad{background:#7c2020}
 .pill.na{background:#4a4a4a}
-.meta{font-size:12px;opacity:.8;margin-top:2px}
+.meta{font-size:12px;opacity:.85;margin-top:2px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chips a{flex:0 0 auto;font-size:13.5px;text-decoration:none;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff}
@@ -41,6 +41,7 @@ p{margin:6px 0}
 .stat .v.na{font-size:15px;font-weight:600;color:var(--muted)}
 .banner{border-radius:var(--radius);padding:14px;margin:12px 0;background:#fff8e8;border:1px solid #ecd9a8}
 .banner.bad{background:#fdf0ef;border-color:#f0cfcb}
+.banner.ok{background:#eef7f1;border-color:#cbe5d5}
 .banner h3{margin:0 0 4px}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 14px;border-radius:11px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:14.5px;text-decoration:none;cursor:pointer}
@@ -51,8 +52,7 @@ p{margin:6px 0}
 .btn[aria-disabled="true"],.btn:disabled{opacity:.42;cursor:not-allowed;pointer-events:none}
 .opp{border-top:1px solid var(--line);padding:12px 0}
 .opp:first-of-type{border-top:0;padding-top:0}
-.excerpt{font-size:14.5px;color:#3d2a20;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
 .tag{font-size:12px;padding:3px 9px;border-radius:999px;background:#f3ece1;color:#5b4636;border:1px solid var(--line)}
 .tag.score{background:#fff3dd;border-color:#ecd9a8;font-weight:700;color:#7a4410}
 .tag.gA{background:#e8f5ee;border-color:#c8e6d5;color:#1f5c3a;font-weight:700}
@@ -60,22 +60,25 @@ p{margin:6px 0}
 .tag.gC{background:#f6f1e8;color:#5b4636}
 .tag.gD{background:#fdf0ef;border-color:#f0cfcb;color:#7c2020}
 .st{font-size:12px;padding:3px 9px;border-radius:999px;font-weight:600}
-.st.new{background:#eef4fb;color:#204a72}
-.st.ready{background:#fff3dd;color:#7a4410}
+.st.written{background:#fff3dd;color:#7a4410}
 .st.published{background:#e8f5ee;color:#1f5c3a}
-.st.rejected,.st.error{background:#fdf0ef;color:#7c2020}
-.st.skipped,.st.approved{background:#f3ece1;color:#5b4636}
+.st.rejected{background:#fdf0ef;color:#7c2020}
+.st.excluded{background:#f3ece1;color:#5b4636}
+.st.ok{background:#e8f5ee;color:#1f5c3a}
+.st.unknown{background:#f3ece1;color:#5b4636}
+.st.err{background:#fdf0ef;color:#7c2020}
 .reason{font-size:13.5px;color:#5b4636;margin-top:6px}
 .reply{margin-top:10px;border:1px dashed var(--line);border-radius:11px;padding:10px;background:#fcfaf6;font-size:14.5px;white-space:pre-wrap}
 details{border:1px solid var(--line);border-radius:11px;padding:10px 12px;margin-top:10px;background:#fff}
-summary{cursor:pointer;font-size:14px;font-weight:600}
+details summary{cursor:pointer;font-size:14px;font-weight:600}
 table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top;word-break:break-word}
 th{font-size:12.5px;color:var(--muted);font-weight:600}
 code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
 pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:10px;overflow:auto;direction:ltr;text-align:left}
 .empty{text-align:center;padding:18px 6px;color:var(--muted);font-size:14px}
 .foot{color:var(--muted);font-size:12.5px;padding:18px 0 30px;border-top:1px solid var(--line);margin-top:20px}
+.na{color:var(--muted)}
 @media(min-width:560px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 </head>
@@ -88,11 +91,10 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     </div>
     <div class="meta" id="updated">لم تُقرأ البيانات بعد</div>
     <nav class="chips" aria-label="أقسام اللوحة">
-      <a href="#overview">نظرة عامة</a>
-      <a href="#opps">فرص جديدة</a>
+      <a href="#overview">مركز التحكم</a>
       <a href="#best">أفضل الفرص</a>
-      <a href="#ready">ردود جاهزة</a>
-      <a href="#published">ردود منشورة</a>
+      <a href="#opps">الفرص</a>
+      <a href="#published">منشور</a>
       <a href="#sources">المصادر</a>
       <a href="#engagement">التفاعل</a>
       <a href="#sales">المبيعات</a>
@@ -108,20 +110,22 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
 </main>
 
 <div class="wrap">
-  <details id="contractBox">
-    <summary>عقد البيانات (ما يحتاجه هذا الملف من نظام الاصطياد)</summary>
+  <details>
+    <summary>عقد البيانات: ما تقرأه هذه الصفحة من ملف التصدير</summary>
     <div id="contractBody"></div>
   </details>
-  <p class="foot">كل رقم في هذه الصفحة مقروء من ملف البيانات المصدَّر. الفراغ يعني «غير متاح»، وليس صفرًا. النقرات لا تُعرض أبدًا كمبيعات.</p>
+  <p class="foot">كل رقم هنا مقروء من ملف التصدير كما هو. الفراغ يعني «لم يُقَس بعد» وليس صفرًا. النقرات لا تُعرض أبدًا كمبيعات، والمبيعات لا تُعرض إلا من مصدر البيع نفسه.</p>
 </div>
 
 <script>
 (function(){
-  var NA = 'غير متاح';
-  var PLATFORM = {reddit:'ريديت', facebook_group:'جروبات فيسبوك', facebook:'فيسبوك', x:'إكس', youtube:'يوتيوب', tiktok:'تيك توك', quora:'كورا', instagram:'إنستجرام', other:'أخرى'};
-  var STATUS = {new:'جديدة', reply_ready:'رد جاهز', approved:'معتمد', published:'منشور', rejected:'مرفوض', skipped:'تم تجاوزه', error:'خطأ'};
-  var CYCLE = {idle:'متوقف بانتظار الدورة', running:'دورة جارية', paused:'موقوف', error:'خطأ في الدورة'};
-  var ERRKIND = {throttle:'تهديد/تقييد', login:'تسجيل دخول', parse:'قراءة الصفحة', network:'شبكة', other:'أخرى'};
+  var NA = 'لم يُقَس بعد';
+  var REVIEW = {written:'مكتوب', rejected:'مرفوض', excluded:'مستثنى'};
+  var PUBLISH = {unpublished:'غير منشور', published:'منشور'};
+  var STATE = {running:'يعمل', stopped:'متوقف', paused:'موقوف', error:'خطأ'};
+  var SRCSTATUS = {ok:'سليم', error:'خطأ', unknown:'غير معروف', throttled:'مقيَّد'};
+  var TIER = {primary:'أساسي', secondary:'ثانوي'};
+  var COMPONENT = {recency:'حداثة المنشور', problem_to_book_fit:'مطابقة المشكلة لفصل في الكتاب', unanswered_question:'وجود سؤال واضح'};
 
   function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
   function has(v){ return v !== null && v !== undefined && v !== ''; }
@@ -138,7 +142,7 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     try { return new Intl.DateTimeFormat('ar-EG-u-nu-latn',{dateStyle:'medium'}).format(d); }
     catch(e){ return d.toISOString().slice(0,10); }
   }
-  function v(x){ var n = num(x); return n === null ? '<span class="muted">'+NA+'</span>' : esc(n); }
+  function v(x){ var n = num(x); return n === null ? '<span class="na">'+NA+'</span>' : esc(n); }
   function stat(k, val, unit){
     var n = num(val);
     return '<div class="stat"><div class="k">'+esc(k)+'</div><div class="v'+(n===null?' na':'')+'">'+(n===null?NA:esc(n)+(unit?(' '+esc(unit)):''))+'</div></div>';
@@ -154,49 +158,60 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
   }
   function tgButton(target, label, cmd, cls){
     var href = tgLink(target, cmd);
-    if(!href) return '<span class="btn '+cls+'" aria-disabled="true" title="غير متاح: لا يوجد هدف تيليجرام في البيانات">'+esc(label)+'</span>';
+    if(!href) return '<span class="btn '+cls+'" aria-disabled="true" title="غير متاح: ملف التصدير لا يحتوي هدف تيليجرام">'+esc(label)+'</span>';
     return '<a class="btn '+cls+'" href="'+esc(href)+'" rel="noopener noreferrer">'+esc(label)+'</a>';
   }
   function openPost(o){
     if(has(o.post_url)) return '<a class="btn" href="'+esc(o.post_url)+'" target="_blank" rel="noopener noreferrer">فتح البوست</a>';
-    return '<span class="btn" aria-disabled="true" title="غير متاح: لا يوجد رابط للبوست">فتح البوست</span>';
+    return '<span class="btn" aria-disabled="true" title="لا يوجد رابط للبوست">فتح البوست</span>';
   }
-  function oppCard(o, d, opts){
-    opts = opts || {};
+  function compChips(list){
+    if(!Array.isArray(list) || !list.length) return '';
+    return list.map(function(c){ return '<span class="tag">غير مقيس: '+esc(COMPONENT[c]||c)+'</span>'; }).join('');
+  }
+  function oppCard(o, d){
     var target = tgTarget(d);
-    var id = has(o.id) ? String(o.id) : '';
-    var st = o.status && STATUS[o.status] ? o.status : 'new';
+    var id = has(o.opp_id) ? String(o.opp_id) : '';
+    var rev = o.excluded ? 'excluded' : (o.review_status && REVIEW[o.review_status] ? o.review_status : '');
+    var pub = o.publish_status && PUBLISH[o.publish_status] ? o.publish_status : '';
     var grade = o.grade ? String(o.grade).toUpperCase().slice(0,1) : '';
     var tags = '';
     tags += '<span class="tag score">'+(has(o.score)?('النقاط '+esc(num(o.score))):('النقاط: '+NA))+'</span>';
     if(grade) tags += '<span class="tag g'+esc(grade)+'">التقدير '+esc(grade)+'</span>';
-    if(o.platform) tags += '<span class="tag">'+esc(PLATFORM[o.platform]||o.platform)+'</span>';
-    if(o.source_name) tags += '<span class="tag">'+esc(o.source_name)+'</span>';
-    if(opts.showStatus !== false) tags += '<span class="st '+esc(st)+'">'+esc(STATUS[st]||st)+'</span>';
+    if(o.source) tags += '<span class="tag">'+esc(o.source)+'</span>';
+    if(o.topic_class) tags += '<span class="tag">'+esc(o.topic_class)+'</span>';
+    if(o.relationship_type) tags += '<span class="tag">'+esc(o.relationship_type)+'</span>';
+    if(rev) tags += '<span class="st '+esc(rev)+'">'+esc(REVIEW[rev]||rev)+'</span>';
+    if(pub) tags += '<span class="st '+(pub==='published'?'published':'unknown')+'">'+esc(PUBLISH[pub]||pub)+'</span>';
     var html = '<div class="opp">';
+    if(has(o.group)) html += '<div class="muted" style="margin-bottom:2px">'+esc(o.group)+'</div>';
     html += '<div class="tags">'+tags+'</div>';
-    if(has(o.post_excerpt)) html += '<div class="excerpt">'+esc(o.post_excerpt)+'</div>';
-    html += '<div class="reason">'+(has(o.reason)?('سبب الاختيار: '+esc(o.reason)):('<span class="muted">سبب الاختيار: '+NA+'</span>'))+'</div>';
+    if(o.excluded && has(o.excluded_reason)) html += '<div class="banner bad" style="margin:8px 0"><b>مستثنى:</b> '+esc(o.excluded_reason)+'</div>';
+    html += '<div class="reason">'+(has(o.reason)?('سبب الاختيار: '+esc(o.reason)):('<span class="na">سبب الاختيار: '+NA+'</span>'))+'</div>';
+    if(has(o.book_chapter)) html += '<div class="muted">الفصل المرتبط: '+esc(o.book_chapter)+'</div>';
     if(has(o.found_at)) html += '<div class="muted">ظهرت: '+esc(dt(o.found_at))+'</div>';
-    if(o.reply && has(o.reply.text)){
-      var r = o.reply;
-      html += '<div class="reply">'+esc(r.text)+'</div>';
-      var rmeta = [];
-      rmeta.push('مراجعة: ' + (r.reviewed === true ? 'تمت' : (r.reviewed === false ? 'لم تتم' : NA)));
-      if(has(r.language)) rmeta.push('اللغة: ' + r.language);
-      if(has(r.published_at)) rmeta.push('نُشر: ' + dt(r.published_at));
-      if(has(r.published_url)) rmeta.push('رابط الرد: ' + r.published_url);
-      html += '<div class="muted">'+esc(rmeta.join(' · '))+'</div>';
+    if(has(o.reply)){
+      html += '<details><summary>الرد المكتوب</summary><div class="reply">'+esc(o.reply)+'</div></details>';
     }
-    var eng = o.engagement || {};
-    html += '<div class="muted">التفاعل: نقرات '+v(eng.clicks)+' · تعليقات '+v(eng.comments)+' · مشاهدات '+v(eng.views)+'</div>';
+    var eng = o.engagement;
+    var engTxt;
+    if(eng && typeof eng === 'object'){
+      engTxt = 'نقرات '+v(eng.clicks)+' · تعليقات '+v(eng.comments)+' · مشاهدات '+v(eng.views);
+    } else {
+      engTxt = '<span class="na">'+NA+' — لا شيء منشور بعد</span>';
+    }
+    html += '<div class="muted">التفاعل: '+engTxt+'</div>';
+    html += '<div class="muted">التحويل: '+(has(o.conversion_status)?esc(o.conversion_status):'<span class="na">'+NA+'</span>')+
+      ' · نُشر: '+(has(o.published_at)?esc(dt(o.published_at)):'<span class="na">'+NA+'</span>')+'</div>';
+    if(Array.isArray(o.unavailable_components) && o.unavailable_components.length){
+      html += '<div class="tags">'+compChips(o.unavailable_components)+'</div>';
+    }
     var actions = '';
     actions += tgButton(target, 'اعتماد', 'APPROVE ' + id, 'primary');
     actions += tgButton(target, 'تعديل', 'EDIT ' + id, '');
     actions += tgButton(target, 'رفض', 'REJECT ' + id, 'ghost');
     actions += openPost(o);
     html += '<div class="row">'+actions+'</div>';
-    if(!target) html += '<div class="muted" style="margin-top:6px">أزرار الاعتماد والتعديل والرفض تحتاج هدف تيليجرام في ملف البيانات (الحقل telegram.target).</div>';
     html += '</div>';
     return html;
   }
@@ -213,177 +228,172 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
       document.getElementById('statusPill').textContent = 'لا بيانات';
       document.getElementById('updated').textContent = 'لم يصل ملف التصدير بعد';
       app.innerHTML = '<div class="banner"><h3>لا توجد بيانات بعد</h3>'+
-        '<p>هذه اللوحة تعرض فقط ما يصدره نظام الاصطياد في ملف <code>data.json</code>. لا يوجد ملف حتى الآن، ولن تُعرض أرقام مُقدَّرة أو تجريبية في مكانه.</p>'+
-        '<p class="muted">المطلوب: تصدير ملف JSON واحد بالعقد المكتوب أسفل الصفحة، ثم رفعه بجانب هذه الصفحة باسم <code>data.json</code>.</p>'+
-        '<div class="row"><button class="btn primary" id="retry">إعادة المحاولة</button></div></div>'+
-        '<div class="card"><h3>ما سيظهر هنا فور وصول البيانات</h3><p class="muted">مركز التحكم · الفرص · أفضل الفرص · الردود الجاهزة · الردود المنشورة · المصادر · التفاعل · المبيعات والتحويلات · التقارير اليومية والأسبوعية · سجل الأخطاء · حالة الأتمتة · الإعدادات</p></div>';
+        '<p>هذه اللوحة تعرض فقط ما يصدره نظام الاصطياد في ملف <code>data.json</code>. لا يوجد ملف الآن، ولن تُعرض أرقام مُقدَّرة أو تجريبية في مكانه.</p>'+
+        '<div class="row"><button class="btn primary" id="retry">إعادة المحاولة</button></div></div>';
       var rb = document.getElementById('retry'); if(rb) rb.addEventListener('click', load);
       return;
     }
-    var cycle = d.cycle || {};
-    var status = String(cycle.status || '').toLowerCase();
-    var pill = document.getElementById('statusPill');
-    var map = {running:['pill warn','دورة جارية'], idle:['pill ok','الأتمتة تعمل'], paused:['pill warn','موقوف'], error:['pill bad','خطأ']};
-    var pm = map[status] || ['pill na', CYCLE[status] || 'حالة غير معروفة'];
-    pill.className = pm[0]; pill.textContent = pm[1];
-    document.getElementById('updated').textContent = has(d.generated_at) ? ('آخر تصدير: ' + dt(d.generated_at)) : 'ملف البيانات بلا وقت تصدير';
 
-    var t = d.totals || {};
+    var auto = d.automation || {};
+    var state = String(auto.state || '').toLowerCase();
+    var pill = document.getElementById('statusPill');
+    var map = {running:['pill ok','يعمل'], stopped:['pill warn','متوقف'], paused:['pill warn','موقوف'], error:['pill bad','خطأ']};
+    var pm = map[state] || ['pill na', STATE[state] || 'حالة غير معروفة'];
+    pill.className = pm[0]; pill.textContent = pm[1];
+    document.getElementById('updated').textContent = has(d.generated_at) ? ('آخر تصدير: ' + dt(d.generated_at)) : 'ملف بلا وقت تصدير';
+
+    var funnel = d.funnel || {};
+    var counts = d.counts || {};
+    var health = d.health || {};
     var opps = Array.isArray(d.opportunities) ? d.opportunities.slice() : [];
-    var newOpps = opps.filter(function(o){ return o.status === 'new' || o.status === 'skipped'; });
-    var ready = opps.filter(function(o){ return o.status === 'reply_ready'; });
-    var published = opps.filter(function(o){ return o.status === 'published'; });
-    var best = opps.slice().sort(function(a,b){ return (Number(b.score)||-1) - (Number(a.score)||-1); }).slice(0,5);
+    var best = opps.filter(function(o){ return !o.excluded; }).sort(function(a,b){ return (Number(b.score)||-1) - (Number(a.score)||-1); }).slice(0,5);
+    var published = opps.filter(function(o){ return o.publish_status === 'published'; });
+    var excluded = opps.filter(function(o){ return o.excluded === true; });
+    var active = opps.filter(function(o){ return !o.excluded; });
+    var target = tgTarget(d);
 
     var html = '';
     html += '<section id="overview"><h2>مركز التحكم</h2><div class="card">';
     html += '<div class="grid">'+
-      stat('فرص مرصودة', t.opportunities_found) +
-      stat('ردود جاهزة', t.replies_ready) +
-      stat('ردود منشورة', t.replies_published) +
-      stat('نقرات', t.clicks) +
+      stat('فرص مرصودة', funnel.discovered) +
+      stat('بعد الاستثناء', funnel.judged) +
+      stat('ردود مكتوبة', funnel.written) +
+      stat('منشور', funnel.published) +
       '</div>';
     html += '<div class="grid" style="margin-top:10px">'+
-      stat('مبيعات', t.sales) +
-      stat('إيراد', t.revenue, t.currency) +
-      stat('معتمدة', t.replies_approved) +
-      stat('مرفوضة', t.replies_rejected) +
+      stat('معتمد', funnel.approved) +
+      stat('تفاعل مقيس', funnel.engagement_measured) +
+      stat('مبيعات مؤكدة', funnel.sales_confirmed) +
+      stat('إيراد', funnel.revenue_confirmed) +
       '</div>';
-    html += '<div style="margin-top:12px" class="muted">'+
-      'حالة الدورة: <b>'+(cycle.status?esc(CYCLE[String(cycle.status)]||cycle.status):NA)+'</b>'+
-      ' · آخر تشغيل: '+(has(cycle.finished_at)?esc(dt(cycle.finished_at)):NA)+
-      ' · الدورة القادمة: '+(has(cycle.next_run_at)?esc(dt(cycle.next_run_at)):NA)+
-      ' · الأتمتة: '+(cycle.automation_enabled === true ? 'مفعلة' : (cycle.automation_enabled === false ? 'موقوفة' : NA))+
+    html += '<div class="muted" style="margin-top:12px">'+
+      'آخر دورة: '+(has(auto.last_cycle_at)?esc(dt(auto.last_cycle_at)):NA)+
+      (has(auto.last_cycle_id)?(' · رقمها '+esc(auto.last_cycle_id)):'')+
+      ' · النشر: '+esc(auto.publishing==='manual'?'يدوي (لا ينشر البرنامج)':(auto.publishing||NA))+
+      ' · مفتاح الإيقاف: '+(auto.stop_switch===true?'مفعّل':'غير مفعّل')+
       '</div>';
-    if(cycle.last_cycle_note) html += '<p class="muted">'+esc(cycle.last_cycle_note)+'</p>';
+    if(auto.note) html += '<p class="muted">'+esc(auto.note)+'</p>';
+    var lc = auto.last_cycle_counts || {};
+    if(Object.keys(lc).length){
+      html += '<details><summary>حصيلة آخر دورة</summary><table><tbody>'+
+        [['جُمع','collected'],['جديد','new'],['مكرر','already_seen'],['قديم متجاوز','stale_skipped'],['مرتَّب','ranked'],['ظهر للعرض','surfaced']]
+          .filter(function(p){ return has(lc[p[1]]); })
+          .map(function(p){ return '<tr><th>'+esc(p[0])+'</th><td>'+v(lc[p[1]])+'</td></tr>'; }).join('')+
+        '</tbody></table></details>';
+    }
+    if(has(health.primary_source_status)) html += '<p class="muted">حالة المصدر الأساسي: '+esc(SRCSTATUS[health.primary_source_status]||health.primary_source_status)+
+      (has(health.last_run_finished)?(' · آخر تشغيل '+esc(dt(health.last_run_finished))):'')+'</p>';
     html += '</div>';
 
-    var target = tgTarget(d);
     html += '<div class="card"><h3>أوامر التشغيل</h3>';
-    html += '<p class="muted">هذه الصفحة ثابتة على GitHub Pages، فلا يمكنها تشغيل النظام أو إيقافه أو تصدير الملف بنفسها. الأزرار هنا تفتح تيليجرام برسالة جاهزة، والنظام ينفّذها.</p>';
+    html += '<p class="muted">الصفحة ثابتة على GitHub Pages: لا يمكنها تشغيل النظام أو إيقافه أو تصدير الملف بنفسها. هذه روابط تفتح تيليجرام برسالة جاهزة، والنظام ينفّذها.</p>';
     if(!target){
-      html += '<div class="banner bad"><h3>هدف تيليجرام غير محدد</h3><p>لتفعيل أوامر التشغيل أضف الحقل <code>telegram.target</code> في ملف البيانات (اسم البوت أو يوزر المستخدم، مثل <code>@name</code>).</p></div>';
+      html += '<div class="banner bad"><h3>لا يوجد هدف تيليجرام في التصدير</h3><p>لتفعيل أي أمر أو اعتماد، أضف الحقل <code>telegram.target</code> إلى ملف التصدير (اسم بوت أو يوزر، مثل <code>@name</code>). إلى أن يصل، الأزرار معطّلة عمدًا بدل أن تبدو شغّالة.</p></div>';
     }
-    html += '<div class="row">';
-    html += tgButton(target, 'تشغيل دورة', 'RUN', 'gold');
-    html += tgButton(target, 'إيقاف الكل', 'STOP', '');
-    html += tgButton(target, 'تصدير البيانات', 'EXPORT', '');
-    html += '</div>';
-    html += '<details><summary>الأوامر كنص جاهز للنسخ</summary><pre>RUN\nSTOP\nEXPORT</pre><p class="muted">تُرسل إلى نفس هدف تيليجرام. أي أمر لا يعرفه النظام لن يُنفَّذ.</p></details>';
+    html += '<div class="row">'+
+      tgButton(target,'تشغيل دورة','RUN','gold')+
+      tgButton(target,'إيقاف الكل','STOP','')+
+      tgButton(target,'تصدير البيانات','EXPORT','')+
+      '</div>';
+    html += '<details><summary>الأوامر كنص جاهز للنسخ</summary><pre>RUN\nSTOP\nEXPORT</pre></details>';
     html += '</div></section>';
 
-    html += section('opps', 'فرص جديدة', newOpps.length, newOpps.length ? newOpps.map(function(o){ return oppCard(o, d); }).join('') : emptyLine('لا فرص جديدة في هذا التصدير.'), 'كل فرصة بحالتها الحقيقية كما وردت في الملف.');
-    html += section('best', 'أفضل الفرص', best.length, best.length ? best.map(function(o){ return oppCard(o, d); }).join('') : emptyLine('لا توجد فرص لتقييمها.'), 'أعلى خمس فرص حسب النقاط الواردة، دون إعادة حساب من عندنا.');
-    html += section('ready', 'ردود جاهزة للمراجعة', ready.length, ready.length ? ready.map(function(o){ return oppCard(o, d); }).join('') : emptyLine('لا ردود بانتظار المراجعة.'), 'الاعتماد والتعديل والرفض تفتح تيليجرام برسالة تحمل معرّف الفرصة.');
-    html += section('published', 'ردود منشورة', published.length, published.length ? published.map(function(o){ return oppCard(o, d); }).join('') : emptyLine('لم يُنشر أي رد بعد.'));
+    html += section('best','أفضل الفرص', best.length, best.length ? best.map(function(o){ return oppCard(o,d); }).join('') : emptyLine('لا فرص مقيَّمة.'), 'أعلى خمس فرص حسب النقاط الواردة في الملف، دون إعادة حساب.');
+    html += section('opps','كل الفرص', active.length, active.length ? active.map(function(o){ return oppCard(o,d); }).join('') : emptyLine('لا فرص في هذا التصدير.'),
+      excluded.length ? ('مستثناة من العدّ: '+num(excluded.length)+'، وتظهر أسفل القسم بسبب الاستثناء.') : '');
+    if(excluded.length){
+      html += '<section id="excluded"><h2>مستثناة <span class="n">'+esc(num(excluded.length))+'</span></h2><div class="card">'+
+        '<p class="muted">الاستثناء وقف نهائي ومسجَّل بسببه، ولا يرفع النقاط أحد لأنه يتألم أكثر.</p>'+
+        excluded.map(function(o){ return oppCard(o,d); }).join('')+'</div></section>';
+    }
+    html += section('published','ردود منشورة', published.length, published.length ? published.map(function(o){ return oppCard(o,d); }).join('') : emptyLine('لم يُنشر رد بعد — النشر يدوي حسب ملف التصدير.'));
 
     var sources = Array.isArray(d.sources) ? d.sources : [];
-    var sh = '';
-    if(sources.length){
-      sh = sources.map(function(s){
-        var st = s.status === 'active' ? '<span class="st published">يعمل</span>' : (s.status === 'paused' ? '<span class="st ready">موقوف</span>' : (s.status === 'error' ? '<span class="st error">خطأ</span>' : '<span class="st">'+esc(s.status||NA)+'</span>'));
-        return '<div class="opp"><div class="tags"><span class="tag">'+esc(s.name||NA)+'</span>'+(s.platform?'<span class="tag">'+esc(PLATFORM[s.platform]||s.platform)+'</span>':'')+st+'</div>'+
-          '<div class="muted">آخر فحص: '+esc(has(s.last_checked_at)?dt(s.last_checked_at):NA)+' · عناصر: '+v(s.items_seen)+(has(s.url)?' · <a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">فتح المصدر</a>':'')+'</div></div>';
-      }).join('');
-    } else sh = emptyLine('لا مصادر مذكورة في التصدير.');
-    html += section('sources', 'المصادر', sources.length, sh);
+    var sh = sources.length ? sources.map(function(s){
+      var st = s.status === 'ok' ? '<span class="st ok">سليم</span>' : (s.status === 'error' ? '<span class="st err">خطأ</span>' : '<span class="st unknown">'+esc(SRCSTATUS[s.status]||s.status||NA)+'</span>');
+      var tags = '<span class="tag">'+esc(s.name||NA)+'</span>'+
+        (s.tier?'<span class="tag">'+esc(TIER[s.tier]||s.tier)+'</span>':'')+
+        (s.adapter?'<span class="tag">'+esc(s.adapter)+'</span>':'')+
+        st+
+        (s.enabled===false?'<span class="st excluded">متوقف</span>':'');
+      return '<div class="opp"><div class="tags">'+tags+'</div>'+
+        '<div class="muted">جُمع: '+v(s.collected)+' · جديد: '+v(s.new)+' · آخر قراءة: '+(has(s.last_read_at)?esc(dt(s.last_read_at)):NA)+'</div>'+
+        (has(s.note)?'<div class="reason">'+esc(s.note)+'</div>':'')+'</div>';
+    }).join('') : emptyLine('لا مصادر في التصدير.');
+    html += section('sources','المصادر', sources.length, sh);
 
-    var eng = d.engagement || {};
-    var eh = '';
-    var ep = eng.clicks_by_platform && typeof eng.clicks_by_platform === 'object' ? eng.clicks_by_platform : null;
-    eh += '<p>نقرات الكل: '+v(eng.total_clicks)+' · زيارات البروفايل: '+v(eng.profile_visits)+'</p>';
-    if(ep && Object.keys(ep).length){
-      eh += '<div class="tags">'+Object.keys(ep).map(function(k){
-        var c = num(ep[k]);
-        return '<span class="tag">'+esc(PLATFORM[k]||k)+': '+(c===null?NA:esc(c))+'</span>';
-      }).join('')+'</div>';
-    }
-    eh += '<p class="muted">وقت القياس: '+esc(has(eng.measured_at)?dt(eng.measured_at):NA)+'</p>';
-    html += section('engagement', 'التفاعل', null, eh, 'النقرات تُعرض كما وردت، ولا تُفسَّر كمبيعات.');
+    var eh = '<p>تفاعل مقيس: '+v(funnel.engagement_measured)+' · مجموع التفاعل: '+v(funnel.engagement_total)+'</p>'+
+      '<p class="muted">كل قيم التفاعل في هذا التصدير فارغة لأن شيئًا لم يُلصق بعد. الفراغ هنا يعني «لم يُقَس»، ولا يعني صفرًا.</p>';
+    html += section('engagement','التفاعل', null, eh);
 
     var sale = d.sales || {};
-    var sl = '<p>عدد الطلبات: '+v(sale.orders)+' · الإيراد: '+v(sale.revenue)+' '+(has(sale.currency)?esc(sale.currency):'')+'</p>'+
-      '<p class="muted">المصدر: '+esc(sale.source||NA)+' · طريقة الإسناد: '+esc(sale.attribution||NA)+' · وقت القياس: '+esc(has(sale.measured_at)?dt(sale.measured_at):NA)+'</p>';
-    if(!has(sale.orders) && !has(sale.revenue)) sl += '<p class="muted">لم تُقَس المبيعات في هذا التصدير. النقرات وحدها لا تُترجم إلى مبيعات هنا.</p>';
-    html += section('sales', 'المبيعات والتحويلات', null, sl, 'المبيعات تأتي من مصدر البيع نفسه (متجر/لوحة)، لا من تقدير.');
+    var sl = '<p>مبيعات مؤكدة: '+v(sale.confirmed_count)+' · الإيراد: '+v(sale.revenue)+' '+(has(sale.currency)?esc(sale.currency):'')+'</p>'+
+      '<p class="muted">المصدر: '+esc(sale.source||NA)+' · وقت القياس: '+(has(sale.as_of)?esc(dt(sale.as_of)):NA)+'</p>';
+    if(has(sale.unavailable_reason)) sl += '<p class="muted">سبب عدم التوفر: '+esc(sale.unavailable_reason)+'</p>';
+    sl += '<p class="muted">النقرات لا تُعرض كمبيعات، ولا يُقدَّر الإيراد من عدد النقرات.</p>';
+    html += section('sales','المبيعات والتحويلات', null, sl);
 
-    var reports = d.reports || {};
-    var rh = '';
-    var daily = Array.isArray(reports.daily) ? reports.daily : [];
-    var weekly = Array.isArray(reports.weekly) ? reports.weekly : [];
-    if(daily.length){
-      rh += '<h3>يومية</h3>'+daily.map(function(r){
-        return '<div class="opp"><div class="tags"><span class="tag">'+esc(has(r.date)?dtShort(r.date):NA)+'</span></div>'+
-          '<div class="muted">فرص '+v(r.found)+' · ردود '+v(r.replied)+' · منشور '+v(r.published)+' · نقرات '+v(r.clicks)+' · مبيعات '+v(r.sales)+'</div>'+
-          (has(r.summary)?'<div class="reason">'+esc(r.summary)+'</div>':'')+'</div>';
-      }).join('');
-    }
-    if(weekly.length){
-      rh += '<h3 style="margin-top:14px">أسبوعية</h3>'+weekly.map(function(r){
-        return '<div class="opp"><div class="tags"><span class="tag">أسبوع '+esc(has(r.week_start)?dtShort(r.week_start):NA)+'</span></div>'+
-          '<div class="muted">فرص '+v(r.found)+' · ردود '+v(r.replied)+' · منشور '+v(r.published)+' · نقرات '+v(r.clicks)+' · مبيعات '+v(r.sales)+'</div>'+
-          (has(r.summary)?'<div class="reason">'+esc(r.summary)+'</div>':'')+'</div>';
-      }).join('');
-    }
-    if(!daily.length && !weekly.length) rh = emptyLine('لا تقارير في هذا التصدير.');
-    html += section('reports', 'التقارير اليومية والأسبوعية', null, rh);
+    var rh = '<p>التقرير اليومي والأسبوعي غير موجودين كحقول في ملف التصدير الحالي.</p>'+
+      '<p class="muted">المتوفر فعلًا: حصيلة آخر دورة أعلاه، ووقت آخر تشغيل. سأعرض التقارير فور إضافتها كحقل <code>reports.daily</code> و<code>reports.weekly</code> بدل أن أؤلّفها من أرقام أخرى.</p>';
+    html += section('reports','التقارير اليومية والأسبوعية', null, rh);
 
     var errors = Array.isArray(d.errors) ? d.errors : [];
     var erh = errors.length ? errors.map(function(e){
-      return '<div class="opp"><div class="tags"><span class="tag">'+esc(ERRKIND[e.kind]||e.kind||NA)+'</span>'+(has(e.source)?'<span class="tag">'+esc(e.source)+'</span>':'')+(e.resolved===true?'<span class="st published">تم حلها</span>':'<span class="st error">مفتوحة</span>')+'</div><div class="reason">'+esc(e.message||NA)+'</div><div class="muted">'+esc(has(e.at)?dt(e.at):NA)+'</div></div>';
-    }).join('') : emptyLine('لا أخطاء مسجلة.');
-    html += section('errors', 'سجل الأخطاء', errors.length, erh);
+      return '<div class="opp"><div class="tags">'+(has(e.kind)?'<span class="tag">'+esc(e.kind)+'</span>':'')+(has(e.source)?'<span class="tag">'+esc(e.source)+'</span>':'')+'</div>'+
+        '<div class="reason">'+esc(e.message||NA)+'</div><div class="muted">'+(has(e.at)?esc(dt(e.at)):NA)+'</div></div>';
+    }).join('') : emptyLine('لا أخطاء مسجلة في هذا التصدير.');
+    html += section('errors','سجل الأخطاء', errors.length, erh);
 
-    var set = d.settings || {};
-    var keys = Object.keys(set);
-    var seth = keys.length ? '<table><tbody>'+keys.map(function(k){
-      var val = set[k]; if(typeof val === 'object') val = JSON.stringify(val);
-      return '<tr><th style="width:44%">'+esc(k)+'</th><td style="word-break:break-word">'+esc(val===null?NA:String(val))+'</td></tr>';
-    }).join('')+'</tbody></table>' : emptyLine('لا إعدادات في هذا التصدير.');
-    html += section('settings', 'الإعدادات', null, seth);
+    var settingsRows = [
+      ['حالة الأتمتة', has(auto.state)?(STATE[auto.state]||auto.state):null],
+      ['مفتاح الإيقاف', auto.stop_switch===true?'مفعّل':(auto.stop_switch===false?'غير مفعّل':null)],
+      ['طريقة النشر', has(auto.publishing)?(auto.publishing==='manual'?'يدوي':auto.publishing):null],
+      ['عدد الفرص في الملف', has(counts.total)?counts.total:null],
+      ['مكتوب', counts.by_review_status?counts.by_review_status.written:null],
+      ['مرفوض', counts.by_review_status?counts.by_review_status.rejected:null],
+      ['مستثنى', counts.by_review_status?counts.by_review_status.excluded:null],
+      ['غير منشور', counts.by_publish_status?counts.by_publish_status.unpublished:null],
+      ['مصادر مفعّلة', sources.filter(function(s){ return s.enabled !== false; }).length]
+    ];
+    html += section('settings','الإعدادات', null, '<table><tbody>'+settingsRows.map(function(r){
+      return '<tr><th style="width:44%">'+esc(r[0])+'</th><td>'+(has(r[1])?esc(String(r[1])):'<span class="na">'+NA+'</span>')+'</td></tr>';
+    }).join('')+'</tbody></table>', 'هذه هي القيم الموجودة فعلًا في التصدير. أي إعداد غير موجود يظهر «لم يُقَس بعد» بدل قيمة مؤلَّفة.');
 
     app.innerHTML = html;
-
-    var miss = Array.isArray(d.unavailable) && d.unavailable.length ? d.unavailable : null;
-    if(miss){
-      var b = document.createElement('div');
-      b.className = 'banner';
-      b.innerHTML = '<h3>حقول غير متاحة في هذا التصدير</h3><p class="muted">'+esc(miss.join(' · '))+'</p>';
-      app.insertBefore(b, app.firstChild);
-    }
   }
 
   function contract(){
     var schema = {
       schema_version: 1,
-      generated_at: 'ISO-8601 datetime of the export',
-      telegram: { target: '@bot_or_user' },
-      cycle: { id: 'string', status: 'idle|running|paused|error', started_at: 'ISO', finished_at: 'ISO', next_run_at: 'ISO', automation_enabled: true, last_cycle_note: 'string' },
-      totals: { opportunities_found: 0, replies_ready: 0, replies_published: 0, replies_approved: 0, replies_rejected: 0, clicks: null, sales: null, revenue: null, currency: 'USD' },
+      generated_at: 'ISO datetime',
+      automation: { state: 'running|stopped|paused|error', stop_switch: false, last_cycle_at: 'ISO', last_cycle_id: 'string', last_cycle_counts: { collected: 0, new: 0, already_seen: 0, stale_skipped: 0, ranked: 0, surfaced: 0 }, publishing: 'manual', note: 'string' },
+      counts: { by_review_status: { written: 0, rejected: 0, excluded: 0 }, by_publish_status: { unpublished: 0 }, total: 0 },
+      funnel: { discovered: 0, excluded: 0, judged: 0, written: 0, approved: 0, published: 0, engagement_measured: 0, engagement_total: 0, sales_confirmed: null, revenue_confirmed: null },
       opportunities: [{
-        id: 'stable id used in Telegram commands',
-        platform: 'reddit|facebook_group|x|youtube|tiktok|quora|instagram|other',
-        source_name: 'group or subreddit name', source_url: 'url',
-        post_url: 'permalink to the original post',
-        post_excerpt: 'the post text (trimmed)',
-        found_at: 'ISO', score: 0, grade: 'A|B|C|D',
-        reason: 'why it was chosen',
-        status: 'new|reply_ready|approved|published|rejected|skipped|error',
-        reply: { text: 'the reply', language: 'en', reviewed: true, reviewed_by: 'string', approved_at: 'ISO', published_at: 'ISO', published_url: 'url' },
-        engagement: { views: null, comments: null, clicks: null, measured_at: 'ISO' },
-        notes: 'string'
+        opp_id: 'stable id (used in Telegram commands)',
+        post_url: 'permalink', source: 'string', group: 'string', found_at: 'ISO',
+        topic_class: 'string', relationship_type: 'string', score: 0, grade: 'A|B|C|D',
+        reason: 'string', book_chapter: 'string', reply: 'string',
+        review_status: 'written|rejected|excluded', publish_status: 'unpublished|published',
+        published_at: 'ISO|null', engagement: 'object|null', conversion_status: 'string|null',
+        excluded: false, excluded_reason: 'string|null', unavailable_components: ['field names not measured']
       }],
-      sources: [{ name: 'string', platform: 'string', url: 'url', status: 'active|paused|error', last_checked_at: 'ISO', items_seen: 0 }],
-      engagement: { total_clicks: null, profile_visits: null, clicks_by_platform: {}, measured_at: 'ISO' },
-      sales: { orders: null, revenue: null, currency: 'USD', source: 'store', attribution: 'link_tag|unknown', measured_at: 'ISO' },
-      reports: { daily: [{ date: 'YYYY-MM-DD', found: 0, replied: 0, published: 0, clicks: null, sales: null, summary: 'string' }], weekly: [{ week_start: 'YYYY-MM-DD', found: 0, replied: 0, published: 0, clicks: null, sales: null, summary: 'string' }] },
-      errors: [{ at: 'ISO', source: 'string', kind: 'throttle|login|parse|network|other', message: 'string', resolved: false }],
-      settings: { max_groups_per_cycle: 2, cycle_interval_hours: 2, language: 'en', link_policy: 'profile_only', approval_required: true, notes: 'string' },
-      unavailable: ['list of fields intentionally not measured']
+      sources: [{ name: 'string', adapter: 'string', tier: 'primary|secondary', enabled: true, status: 'ok|error|unknown', collected: 0, new: 0, note: 'string', last_read_at: 'ISO' }],
+      sales: { confirmed_count: null, revenue: null, currency: 'USD', source: 'Gumroad', as_of: 'ISO|null', unavailable_reason: 'string' },
+      errors: [{ at: 'ISO', source: 'string', kind: 'string', message: 'string' }],
+      health: { last_run_file: 'string', last_run_started: 'ISO', last_run_finished: 'ISO', primary_source_status: 'ok' }
     };
     document.getElementById('contractBody').innerHTML =
-      '<p class="muted">ملف واحد: <code>data.json</code> بجانب هذه الصفحة. أي حقل غير مقيس يُرسل <code>null</code> ولا يُقدَّر من عندنا. معرّف الفرصة <code>id</code> هو نفسه المستخدم في أوامر تيليجرام: <code>APPROVE &lt;id&gt;</code> و<code>EDIT &lt;id&gt;</code> و<code>REJECT &lt;id&gt;</code>.</p>'+
-      '<pre>'+esc(JSON.stringify(schema, null, 2))+'</pre>';
+      '<p class="muted">هذا هو الشكل الذي تقرأه الصفحة الآن، وهو نفس شكل التصدير الحقيقي. معرّف الفرصة <code>opp_id</code> هو ما تحمله أوامر تيليجرام: <code>APPROVE &lt;opp_id&gt;</code> و<code>EDIT &lt;opp_id&gt;</code> و<code>REJECT &lt;opp_id&gt;</code>.</p>'+
+      '<pre>'+esc(JSON.stringify(schema,null,2))+'</pre>'+
+      '<h3 style="margin-top:12px">حقول مطلوبة إضافتها (غير موجودة في التصدير الحالي)</h3>'+
+      '<table><tbody>'+
+      '<tr><th>telegram.target</th><td>اسم بوت أو يوزر تيليجرام. بدونه لا يمكن بناء أي زر اعتماد أو تشغيل، والصفحة تعطّله وتقول السبب.</td></tr>'+
+      '<tr><th>opportunity.post_excerpt</th><td>نص المنشور الأصلي. حاليًا يظهر «سبب الاختيار» فقط، والمالك يحتاج يقرأ البوست ليحكم على الرد دون فتح كل رابط.</td></tr>'+
+      '<tr><th>reports.daily[] / reports.weekly[]</th><td>تاريخ، فرص، ردود، منشور، نقرات، مبيعات. غير موجودة الآن، والقسم يقول ذلك بدل أن يؤلّف تقريرًا.</td></tr>'+
+      '<tr><th>settings</th><td>فاصل الدورة، حد المصادر لكل دورة، شرط الموافقة، وسياسة اللينك — إن وُجدت كإعدادات فعلية. غير موجودة الآن، والقسم يعرض فقط قيم الأتمتة والمصادر الحقيقية.</td></tr>'+
+      '<tr><th>engagement (لكل فرصة + إجمالي)</th><td>نقرات/تعليقات/مشاهدات مع وقت القياس، بعد أول نشر. الآن <code>null</code> ويُعرض «لم يُقَس بعد».</td></tr>'+
+      '</tbody></table>';
   }
 
   function load(){
@@ -391,9 +401,7 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     fetch('./data.json', {cache:'no-store'}).then(function(r){
       if(!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
-    }).then(function(d){ render(d); }).catch(function(){
-      render(null);
-    });
+    }).then(function(d){ render(d); }).catch(function(){ render(null); });
   }
   window.render = render;
   load();
