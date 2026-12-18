@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#3a2418">
+<link rel="manifest" href="/hunt/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/hunt/apple-touch-icon.png">
 <title>اصطياد العميل — لوحة التحكم</title>
 <style>
 :root{--bg:#fbf7f1;--card:#fff;--ink:#2a1a12;--muted:#7a6a60;--line:#e7dccf;--brand:#3a2418;--gold:#c9923f;--ok:#2e7d4f;--warn:#a8571b;--bad:#a02b2b;--radius:14px}
@@ -130,6 +132,25 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
   function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
   function has(v){ return v !== null && v !== undefined && v !== ''; }
   function num(v){ return has(v) && !isNaN(Number(v)) ? new Intl.NumberFormat('ar-EG-u-nu-latn').format(Number(v)) : null; }
+  function plural(n, one, two, many){
+    if(n === 1) return one;
+    if(n === 2) return two;
+    if(n >= 3 && n <= 10) return n + ' ' + many;
+    return n + ' ' + one;
+  }
+  function ageOf(iso){
+    if(!has(iso)) return null;
+    var t = new Date(iso).getTime(); if(isNaN(t)) return null;
+    var ms = Date.now() - t;
+    if(ms < 0) return 'وقت غير صحيح في الملف';
+    var m = Math.floor(ms/60000);
+    if(m < 1) return 'الآن';
+    if(m < 60) return 'قبل ' + plural(m, 'دقيقة', 'دقيقتين', 'دقائق');
+    var h = Math.floor(m/60);
+    if(h < 24) return 'قبل ' + plural(h, 'ساعة', 'ساعتين', 'ساعات');
+    var dd = Math.floor(h/24);
+    return 'قبل ' + plural(dd, 'يوم', 'يومين', 'أيام');
+  }
   function dt(v){
     if(!has(v)) return null;
     var d = new Date(v); if(isNaN(d.getTime())) return String(v);
@@ -232,7 +253,7 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
   }
   function emptyLine(t){ return '<div class="empty">'+esc(t)+'</div>'; }
 
-  function render(d){
+  function render(d, meta){
     var app = document.getElementById('app');
     if(!d){
       document.getElementById('statusPill').className = 'pill na';
@@ -251,7 +272,8 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     var map = {running:['pill ok','يعمل'], stopped:['pill warn','متوقف'], paused:['pill warn','موقوف'], error:['pill bad','خطأ']};
     var pm = map[state] || ['pill na', STATE[state] || 'حالة غير معروفة'];
     pill.className = pm[0]; pill.textContent = pm[1];
-    document.getElementById('updated').textContent = has(d.generated_at) ? ('آخر تصدير: ' + dt(d.generated_at)) : 'ملف بلا وقت تصدير';
+    var ageTxt = ageOf(d.generated_at);
+    document.getElementById('updated').textContent = 'آخر تصدير: ' + (has(d.generated_at) ? dt(d.generated_at) : 'بلا وقت') + (ageTxt ? (' — ' + ageTxt) : '');
 
     var funnel = d.funnel || {};
     var counts = d.counts || {};
@@ -370,7 +392,17 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
       return '<tr><th style="width:44%">'+esc(r[0])+'</th><td>'+(has(r[1])?esc(String(r[1])):'<span class="na">'+NA+'</span>')+'</td></tr>';
     }).join('')+'</tbody></table>', 'هذه هي القيم الموجودة فعلًا في التصدير. أي إعداد غير موجود يظهر «لم يُقَس بعد» بدل قيمة مؤلَّفة.');
 
-    app.innerHTML = html;
+    var banners = '';
+    if(meta && meta.fromCache){
+      banners += '<div class="banner"><h3>نسخة محفوظة</h3><p class="muted">هذه نسخة محفوظة من ملف البيانات' +
+        (meta.cachedAt ? (' (حُفظت ' + ageOf(meta.cachedAt) + ')') : '') +
+        '، ويجري تحديثها في الخلفية. الأرقام قد لا تكون الأحدث.</p></div>';
+    }
+    var gt = has(d.generated_at) ? new Date(d.generated_at).getTime() : NaN;
+    if(!isNaN(gt) && (Date.now() - gt) > 6*3600*1000){
+      banners += '<div class="banner"><h3>بيانات قديمة</h3><p class="muted">آخر تصدير ' + esc(ageTxt || '') + '، والأرقام تتغير كل دورة. هذه ليست صورة حيّة.</p></div>';
+    }
+    app.innerHTML = banners + html;
   }
 
   function contract(){
@@ -411,11 +443,17 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     contract();
     fetch('./data.json', {cache:'no-store'}).then(function(r){
       if(!r.ok) throw new Error('HTTP ' + r.status);
-      return r.json();
-    }).then(function(d){ render(d); }).catch(function(){ render(null); });
+      var meta = {fromCache: r.headers.get('x-hunt-cache') === '1', cachedAt: r.headers.get('x-hunt-cached-at')};
+      return r.json().then(function(d){ return {d:d, meta:meta}; });
+    }).then(function(x){ render(x.d, x.meta); }).catch(function(){ render(null); });
   }
   window.render = render;
   load();
+  if('serviceWorker' in navigator){
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('/hunt/sw.js', {scope:'/hunt/'}).catch(function(){});
+    });
+  }
 })();
 </script>
 </body>
