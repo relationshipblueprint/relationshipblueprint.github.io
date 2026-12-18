@@ -306,7 +306,7 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
 
   function load(){
     contract();
-    fetch('./data.json', {cache:'no-store'}).then(function(r){
+    fetch('./data.json?v=' + Date.now(), {cache:'no-store'}).then(function(r){
       if(!r.ok) throw new Error('HTTP ' + r.status);
       var meta = {fromCache: r.headers.get('x-hunt-cache') === '1', cachedAt: r.headers.get('x-hunt-cached-at')};
       return r.json().then(function(d){ return {d:d, meta:meta}; });
