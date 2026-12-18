@@ -186,7 +186,10 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     var html = '<div class="opp">';
     if(has(o.group)) html += '<div class="muted" style="margin-bottom:2px">'+esc(o.group)+'</div>';
     html += '<div class="tags">'+tags+'</div>';
-    if(o.excluded && has(o.excluded_reason)) html += '<div class="banner bad" style="margin:8px 0"><b>مستثنى:</b> '+esc(o.excluded_reason)+'</div>';
+    if(o.excluded && has(o.excluded_reason)){
+      var er = String(o.excluded_reason).replace(/^\s*(excluded|rejected)\s*:\s*/i,'');
+      html += '<div class="banner bad" style="margin:8px 0"><b>مستثنى:</b> '+esc(er)+'</div>';
+    }
     html += '<div class="reason">'+(has(o.reason)?('سبب الاختيار: '+esc(o.reason)):('<span class="na">سبب الاختيار: '+NA+'</span>'))+'</div>';
     if(has(o.book_chapter)) html += '<div class="muted">الفصل المرتبط: '+esc(o.book_chapter)+'</div>';
     if(has(o.found_at)) html += '<div class="muted">ظهرت: '+esc(dt(o.found_at))+'</div>';
@@ -207,11 +210,19 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
       html += '<div class="tags">'+compChips(o.unavailable_components)+'</div>';
     }
     var actions = '';
+    if(o.excluded === true){
+      actions += openPost(o);
+      html += '<div class="row">'+actions+'</div>';
+      html += '<div class="muted">الاستثناء نهائي: لا يُعتمد ولا يُرد عليه، والسبب مسجَّل أعلاه.</div>';
+      html += '</div>';
+      return html;
+    }
     actions += tgButton(target, 'اعتماد', 'APPROVE ' + id, 'primary');
     actions += tgButton(target, 'تعديل', 'EDIT ' + id, '');
     actions += tgButton(target, 'رفض', 'REJECT ' + id, 'ghost');
     actions += openPost(o);
     html += '<div class="row">'+actions+'</div>';
+    if(!target) html += '<div class="muted" style="margin-top:6px">هذه الأزرار معطّلة لأن التصدير لا يحتوي <code>telegram.target</code>.</div>';
     html += '</div>';
     return html;
   }
@@ -272,7 +283,7 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
       ' · النشر: '+esc(auto.publishing==='manual'?'يدوي (لا ينشر البرنامج)':(auto.publishing||NA))+
       ' · مفتاح الإيقاف: '+(auto.stop_switch===true?'مفعّل':'غير مفعّل')+
       '</div>';
-    if(auto.note) html += '<p class="muted">'+esc(auto.note)+'</p>';
+    if(auto.note) html += '<p class="muted">ملاحظة النظام: '+esc(auto.note)+'</p>';
     var lc = auto.last_cycle_counts || {};
     if(Object.keys(lc).length){
       html += '<details><summary>حصيلة آخر دورة</summary><table><tbody>'+
