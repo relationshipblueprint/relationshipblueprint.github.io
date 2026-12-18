@@ -273,7 +273,9 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     var pm = map[state] || ['pill na', STATE[state] || 'حالة غير معروفة'];
     pill.className = pm[0]; pill.textContent = pm[1];
     var ageTxt = ageOf(d.generated_at);
-    document.getElementById('updated').textContent = 'آخر تصدير: ' + (has(d.generated_at) ? dt(d.generated_at) : 'بلا وقت') + (ageTxt ? (' — ' + ageTxt) : '');
+    var fromCache = !!(meta && meta.fromCache);
+    var cachedAgeMs = (meta && meta.cachedAt) ? (Date.now() - new Date(meta.cachedAt).getTime()) : null;
+    document.getElementById('updated').textContent = 'آخر تصدير: ' + (has(d.generated_at) ? dt(d.generated_at) : 'بلا وقت') + (ageTxt ? (' — ' + ageTxt) : '') + (fromCache ? ' · من نسخة محفوظة' : '');
 
     var funnel = d.funnel || {};
     var counts = d.counts || {};
@@ -393,10 +395,13 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     }).join('')+'</tbody></table>', 'هذه هي القيم الموجودة فعلًا في التصدير. أي إعداد غير موجود يظهر «لم يُقَس بعد» بدل قيمة مؤلَّفة.');
 
     var banners = '';
-    if(meta && meta.fromCache){
-      banners += '<div class="banner"><h3>نسخة محفوظة</h3><p class="muted">هذه نسخة محفوظة من ملف البيانات' +
+    var offline = (typeof navigator !== 'undefined' && navigator.onLine === false);
+    var cacheOld = (cachedAgeMs !== null && cachedAgeMs > 30*60*1000);
+    if(fromCache && (offline || cacheOld)){
+      banners += '<div class="banner"><h3>' + (offline ? 'بدون اتصال — نسخة محفوظة' : 'نسخة محفوظة قديمة') + '</h3><p class="muted">' +
+        (offline ? 'لا يوجد اتصال الآن، فهذه آخر نسخة محفوظة من ملف البيانات' : 'هذه نسخة محفوظة من ملف البيانات') +
         (meta.cachedAt ? (' (حُفظت ' + ageOf(meta.cachedAt) + ')') : '') +
-        '، ويجري تحديثها في الخلفية. الأرقام قد لا تكون الأحدث.</p></div>';
+        '. الأرقام ليست حيّة، والتحديث يجري في الخلفية عندما يعود الاتصال.</p></div>';
     }
     var gt = has(d.generated_at) ? new Date(d.generated_at).getTime() : NaN;
     if(!isNaN(gt) && (Date.now() - gt) > 6*3600*1000){
