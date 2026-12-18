@@ -280,11 +280,11 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     var sources = Array.isArray(d.sources) ? d.sources : [];
     var sh = '';
     if(sources.length){
-      sh = '<table><thead><tr><th>المصدر</th><th>المنصة</th><th>الحالة</th><th>آخر فحص</th><th>عناصر</th></tr></thead><tbody>'+
-        sources.map(function(s){
-          var st = s.status === 'active' ? '<span class="st published">يعمل</span>' : (s.status === 'paused' ? '<span class="st ready">موقوف</span>' : (s.status === 'error' ? '<span class="st error">خطأ</span>' : esc(s.status||NA)));
-          return '<tr><td>'+esc(s.name||NA)+(has(s.url)?'<div class="muted"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">فتح</a></div>':'')+'</td><td>'+esc(PLATFORM[s.platform]||s.platform||NA)+'</td><td>'+st+'</td><td>'+esc(has(s.last_checked_at)?dt(s.last_checked_at):NA)+'</td><td>'+v(s.items_seen)+'</td></tr>';
-        }).join('')+'</tbody></table>';
+      sh = sources.map(function(s){
+        var st = s.status === 'active' ? '<span class="st published">يعمل</span>' : (s.status === 'paused' ? '<span class="st ready">موقوف</span>' : (s.status === 'error' ? '<span class="st error">خطأ</span>' : '<span class="st">'+esc(s.status||NA)+'</span>'));
+        return '<div class="opp"><div class="tags"><span class="tag">'+esc(s.name||NA)+'</span>'+(s.platform?'<span class="tag">'+esc(PLATFORM[s.platform]||s.platform)+'</span>':'')+st+'</div>'+
+          '<div class="muted">آخر فحص: '+esc(has(s.last_checked_at)?dt(s.last_checked_at):NA)+' · عناصر: '+v(s.items_seen)+(has(s.url)?' · <a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">فتح المصدر</a>':'')+'</div></div>';
+      }).join('');
     } else sh = emptyLine('لا مصادر مذكورة في التصدير.');
     html += section('sources', 'المصادر', sources.length, sh);
 
@@ -293,7 +293,10 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     var ep = eng.clicks_by_platform && typeof eng.clicks_by_platform === 'object' ? eng.clicks_by_platform : null;
     eh += '<p>نقرات الكل: '+v(eng.total_clicks)+' · زيارات البروفايل: '+v(eng.profile_visits)+'</p>';
     if(ep && Object.keys(ep).length){
-      eh += '<table><thead><tr><th>المنصة</th><th>نقرات</th></tr></thead><tbody>'+Object.keys(ep).map(function(k){ return '<tr><td>'+esc(PLATFORM[k]||k)+'</td><td>'+v(ep[k])+'</td></tr>'; }).join('')+'</tbody></table>';
+      eh += '<div class="tags">'+Object.keys(ep).map(function(k){
+        var c = num(ep[k]);
+        return '<span class="tag">'+esc(PLATFORM[k]||k)+': '+(c===null?NA:esc(c))+'</span>';
+      }).join('')+'</div>';
     }
     eh += '<p class="muted">وقت القياس: '+esc(has(eng.measured_at)?dt(eng.measured_at):NA)+'</p>';
     html += section('engagement', 'التفاعل', null, eh, 'النقرات تُعرض كما وردت، ولا تُفسَّر كمبيعات.');
@@ -309,12 +312,18 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     var daily = Array.isArray(reports.daily) ? reports.daily : [];
     var weekly = Array.isArray(reports.weekly) ? reports.weekly : [];
     if(daily.length){
-      rh += '<h3>يومية</h3><table><thead><tr><th>التاريخ</th><th>فرص</th><th>ردود</th><th>منشور</th><th>نقرات</th><th>مبيعات</th></tr></thead><tbody>'+
-        daily.map(function(r){ return '<tr><td>'+esc(has(r.date)?dtShort(r.date):NA)+'</td><td>'+v(r.found)+'</td><td>'+v(r.replied)+'</td><td>'+v(r.published)+'</td><td>'+v(r.clicks)+'</td><td>'+v(r.sales)+'</td></tr>'; }).join('')+'</tbody></table>';
+      rh += '<h3>يومية</h3>'+daily.map(function(r){
+        return '<div class="opp"><div class="tags"><span class="tag">'+esc(has(r.date)?dtShort(r.date):NA)+'</span></div>'+
+          '<div class="muted">فرص '+v(r.found)+' · ردود '+v(r.replied)+' · منشور '+v(r.published)+' · نقرات '+v(r.clicks)+' · مبيعات '+v(r.sales)+'</div>'+
+          (has(r.summary)?'<div class="reason">'+esc(r.summary)+'</div>':'')+'</div>';
+      }).join('');
     }
     if(weekly.length){
-      rh += '<h3 style="margin-top:14px">أسبوعية</h3><table><thead><tr><th>الأسبوع</th><th>فرص</th><th>ردود</th><th>منشور</th><th>نقرات</th><th>مبيعات</th></tr></thead><tbody>'+
-        weekly.map(function(r){ return '<tr><td>'+esc(has(r.week_start)?dtShort(r.week_start):NA)+'</td><td>'+v(r.found)+'</td><td>'+v(r.replied)+'</td><td>'+v(r.published)+'</td><td>'+v(r.clicks)+'</td><td>'+v(r.sales)+'</td></tr>'; }).join('')+'</tbody></table>';
+      rh += '<h3 style="margin-top:14px">أسبوعية</h3>'+weekly.map(function(r){
+        return '<div class="opp"><div class="tags"><span class="tag">أسبوع '+esc(has(r.week_start)?dtShort(r.week_start):NA)+'</span></div>'+
+          '<div class="muted">فرص '+v(r.found)+' · ردود '+v(r.replied)+' · منشور '+v(r.published)+' · نقرات '+v(r.clicks)+' · مبيعات '+v(r.sales)+'</div>'+
+          (has(r.summary)?'<div class="reason">'+esc(r.summary)+'</div>':'')+'</div>';
+      }).join('');
     }
     if(!daily.length && !weekly.length) rh = emptyLine('لا تقارير في هذا التصدير.');
     html += section('reports', 'التقارير اليومية والأسبوعية', null, rh);
@@ -329,7 +338,7 @@ pre{background:#f6f1e8;border:1px solid var(--line);border-radius:10px;padding:1
     var keys = Object.keys(set);
     var seth = keys.length ? '<table><tbody>'+keys.map(function(k){
       var val = set[k]; if(typeof val === 'object') val = JSON.stringify(val);
-      return '<tr><th>'+esc(k)+'</th><td>'+esc(val===null?NA:String(val))+'</td></tr>';
+      return '<tr><th style="width:44%">'+esc(k)+'</th><td style="word-break:break-word">'+esc(val===null?NA:String(val))+'</td></tr>';
     }).join('')+'</tbody></table>' : emptyLine('لا إعدادات في هذا التصدير.');
     html += section('settings', 'الإعدادات', null, seth);
 
