@@ -1,11 +1,12 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "generated_at": "2026-12-18T11:15:13+02:00",
+  "note": "أرقام مجمّعة فقط. لا تُصدَّر أي صفوف أو روابط أو أسماء مجتمعات أو نصوص ردود.",
   "automation": {
     "state": "running",
     "stop_switch": false,
+    "publishing": "manual",
     "last_cycle_at": "2026-12-18T09:59:23+02:00",
-    "last_cycle_id": "09596bcn",
     "last_cycle_counts": {
       "collected": 24,
       "new": 13,
@@ -13,20 +14,50 @@
       "stale_skipped": 10,
       "ranked": 13,
       "surfaced": 6
-    },
-    "publishing": "manual",
-    "note": "the program never posts; a reply is pasted by hand"
+    }
   },
   "counts": {
+    "total": 16,
     "by_review_status": {
-      "excluded": 1,
+      "written": 11,
       "rejected": 4,
-      "written": 11
+      "excluded": 1
     },
-    "by_publish_status": {
-      "unpublished": 16
+    "by_grade": {
+      "C": 4,
+      "D": 11,
+      "ungraded": 1
     },
-    "total": 16
+    "by_topic": {
+      "communication": 2,
+      "distance": 1,
+      "trust": 1,
+      "other": 1,
+      "dating": 8,
+      "breakup": 2,
+      "unknown": 1
+    },
+    "by_relationship_type": {
+      "boyfriend": 2,
+      "husband": 1,
+      "partner": 2,
+      "ex": 3,
+      "dating": 5,
+      "friend": 1,
+      "unknown": 2
+    }
+  },
+  "replies": {
+    "written": 11
+  },
+  "sources": {
+    "total": 3,
+    "enabled": 2,
+    "by_status": {
+      "ok": 2,
+      "unknown": 1
+    },
+    "note": "بلا أسماء مجتمعات وبلا روابط"
   },
   "funnel": {
     "discovered": 16,
@@ -38,439 +69,12 @@
     "engagement_measured": 0,
     "engagement_total": 0,
     "sales_confirmed": null,
-    "revenue_confirmed": null,
-    "conversion_unavailable": 0
+    "revenue_confirmed": null
   },
-  "opportunities": [
-    {
-      "opp_id": "opp-ced705cd5618",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2274822506747001/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "communication",
-      "relationship_type": "boyfriend",
-      "score": 65,
-      "grade": "C",
-      "reason": "he broke a boundary he set himself, and she has spent a year and a half asking to feel loved with nothing changing until he was caught",
-      "book_chapter": "Chapter 7: Appreciation, Affection and Emotional Intimacy",
-      "reply": "Two things happened here and only one of them is about the videos. For a year and a half you told him what you needed and nothing moved. Then he broke your heart, and within days he was doing nearly everything you had been asking for. That tells you he was always able to. He was not unable, he was unmotivated, and what motivated him was the cost, not your unhappiness.\n\nThat is worth sitting with, because it is the actual question you asked. Not whether he loves you, but what it takes for him to act like it. Right now the answer is a crisis.\n\nHe also set this boundary himself. He told you what he considered cheating, so he does not get to be surprised that you took him at his word, and you do not have to defend being hurt to anyone in those comments.\n\nWhat I would say to him, plainly: I am not asking you to be sorry, I can see that you are. I am asking whether this is still true in two months, when nothing is wrong and nobody caught you. Then watch. Effort that appears after a crisis and disappears when the crisis passes is the answer to your question, and it will be obvious within weeks.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-2899e0bca31d",
-      "post_url": "https://www.facebook.com/groups/558754007547305/posts/29597882776541042/",
-      "source": "facebook-groups",
-      "group": "WOMEN ASK MEN RELATIONSHIP ADVICE",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "communication",
-      "relationship_type": "husband",
-      "score": 56,
-      "grade": "C",
-      "reason": "a husband alternating between divorce and another baby while telling her to be quiet, and she has no money of her own to think with",
-      "book_chapter": "Chapter 12: Difficult Conversations: Family, Intimacy, Big Decisions",
-      "reply": "He is not confused. He is negotiating, and the back and forth is the negotiation. Divorce one minute and another baby the next keeps you exactly where he needs you: at home, running the children, not asking questions, not making plans of your own. The night he told you to learn to be quiet and then asked why you were not madder is the tell. He was checking whether you would hold him to it. You did not, and the next day he was your best friend again.\n\nThe part I would not skip past is the money. You stopped working because he insisted, for a career that required it, and now you are dependent on a man who says his only job is income. That is not an arrangement, it is leverage, and it is worth knowing what you would need to earn and what childcare would cost before you need to know it.\n\nWhat you can say: I am not going to guess what you meant on my birthday. If you want a divorce, say it plainly and we will work out what that looks like. If you do not, then we need a plan, and part of that plan is that I am allowed to ask where you are.\n\nThen watch whether he can hold one position for a month, or whether he goes back to being vague the moment you stop pushing. Confusion that clears when you stop asking is not confusion.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-bc7b49c0c1e6",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278338109728774/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "distance",
-      "relationship_type": "boyfriend",
-      "score": 56,
-      "grade": "C",
-      "reason": "he kept the easy half of the relationship and let the effort go quiet, and she is reading sex as evidence against the silence",
-      "book_chapter": "Chapter 5: The Daily Check-In",
-      "reply": "He has kept the parts of the relationship that are easy for him and let the parts that cost him something go quiet. Sex twice a week, no messages, fewer calls, less time. That is not what stress looks like from a man who wants the relationship. Stress makes people tired, it does not make them stop being curious about the person they love.\n\nYou also gave him an out and he did not take it, which feels like reassurance and is not. A man can say \"I want this\" because the alternative is a conversation he does not want to have tonight. Words are cheap when nothing is being asked of him.\n\nSo ask for something specific and small, and watch what happens to it. Not \"I need more effort\". Something like: I want us to talk on the phone twice this week, and I want one evening that is planned, not assumed. If he does it, you have something to work with. If he agrees and it does not happen, you have your answer, and it is not about his stress.\n\nThe question you asked is the right one. Just do not answer it from how the sex feels.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-1179073f032f",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278596079702977/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "trust",
-      "relationship_type": "partner",
-      "score": 54,
-      "grade": "C",
-      "reason": "her partner of nine years chased a stranger for one evening and dropped it, and she needs a male read on why",
-      "book_chapter": "Chapter 11: Rebuilding Trust After a Break",
-      "reply": "What you are describing is not the start of an affair. An affair needs a second meeting. He got the number, rang for eight minutes, and dropped it. That pattern is a man chasing the feeling of being wanted by someone new, not a man building something. The moment she answered and the chase was over, the feeling was gone, and so was he.\n\nThat is also why his answer was useless. \"I weren't feeling it\" is the truth as far as he can see it: he was feeling something for two hours and then he was not. Men are bad at naming that, because naming it means admitting it had nothing to do with you and everything to do with him needing proof he still could.\n\nThe question worth asking him is not about her. It is: what were you looking for that night that you did not think you could ask me for. If he can answer that without blaming you, you have something to work with. If he shrugs, you have your answer about the nine years, and it is not about your looks or about something you are failing to give him.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "recency",
-        "unanswered_question"
-      ]
-    },
-    {
-      "opp_id": "opp-c4f43c4be303",
-      "post_url": "https://www.facebook.com/groups/558754007547305/posts/29598507853145201/",
-      "source": "facebook-groups",
-      "group": "WOMEN ASK MEN RELATIONSHIP ADVICE",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "other",
-      "relationship_type": "partner",
-      "score": 48,
-      "grade": "D",
-      "reason": "five years of an unequal household and a partner who does not plan, contribute or compliment, and she is asking whether she is blind",
-      "book_chapter": "Chapter 8: Talking About Money, Time and Chores",
-      "reply": null,
-      "review_status": "rejected",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-2d17dd332598",
-      "post_url": "https://www.facebook.com/groups/558754007547305/posts/29599581743037812/",
-      "source": "facebook-groups",
-      "group": "WOMEN ASK MEN RELATIONSHIP ADVICE",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "ex",
-      "score": 37,
-      "grade": "D",
-      "reason": "she wants to date her ex's best friend and is really asking whether her ex would mind",
-      "book_chapter": "",
-      "reply": "The honest answer to \"should I go for his friend\" is not yet, and not because of the moral. You are not really asking whether that man is available. You are asking whether your ex would mind, and that is the whole problem: you are still running your decisions past a man who told you there is no chance. Calling it moving on does not change what it is.\n\nThere are also live legal issues. Anything you do inside your ex's circle right now, including one message to his best friend, becomes something he can describe to a lawyer, or to the friend, as you not letting go. That is a real cost for a man you have never spoken to.\n\nIf you want a rule: no contact with anyone in his circle until the legal thing is finished, and no dating until \"what would he think\" stops being the first question you ask. When you can imagine his opinion and feel nothing but mild embarrassment, you will be ready. The friend will still be there, or he will not.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-7af0d8a5a1bc",
-      "post_url": "https://www.facebook.com/groups/558754007547305/posts/29597753993220587/",
-      "source": "facebook-groups",
-      "group": "WOMEN ASK MEN RELATIONSHIP ADVICE",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "dating",
-      "score": 35,
-      "grade": "D",
-      "reason": "a man she has known a month cried in front of her twice and she cannot tell honesty from manipulation",
-      "book_chapter": "",
-      "reply": "Two things can be true and neither is a verdict. Men who cry easily are sometimes the most honest men in the room, and sometimes they are men who learned that being the saddest person in it gets them cared for. A month in you cannot tell which from the crying itself, so do not try. Watch something else: after he has been open, does he ask about you.\n\nThe line that would make me careful is \"I never opened up to my ex wife like this.\" That is a compliment with a hook in it. It makes you special, and it also tells you he is comparing you to her already, a month in, while he is still raw from the divorce. It does not mean he is lying. It means you are being handed a role, the woman who finally understands him, and that role gets heavy fast.\n\nWhat you can say, plainly: I like that you cry with me, and I need to know it goes both ways, and I need us to still be fun sometimes. Then watch whether he can hear that without turning it into another wound. A man who can is genuine. A man who makes your caution into his next hurt feeling has shown you what the next year looks like.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-5f105c050d39",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278081683087750/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "friend",
-      "score": 34,
-      "grade": "D",
-      "reason": "she told a friend she did not like him, he mirrored it back, and she wants to know if he meant it",
-      "book_chapter": "",
-      "reply": "That answer was not a feeling, it was a mirror. He asked a question he had probably already answered for himself, you said no, and he said it back so that neither of you would have to be the one who was rejected. It felt off putting because you were listening for something real and got a line.\n\nThere is a second possibility and it matters. Asking \"do you like me as more than a friend\", then asking \"are you absolutely sure\", is what a man does when he is about to say it himself. When you said no twice, he took the exit you handed him. That is not dishonesty, it is a man protecting his pride in front of a friend he still has to see.\n\nYou do not have to guess. If you want to know, the words are simple: when you asked me that, I panicked, and the honest answer was different. Then say nothing else and let him answer. If he goes quiet and comes back with something real, you have it. If he repeats the line about not having feelings, believe him and stop spending your days on it.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-4bd1a409ea19",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278344319728153/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "breakup",
-      "relationship_type": "ex",
-      "score": 33,
-      "grade": "D",
-      "reason": "she is not ready to date but wants a distraction from texting her ex",
-      "book_chapter": "",
-      "reply": "There is no number. A week is fine for one woman and six months is too soon for another, and neither of them is doing it wrong. The thing that decides it is not how long, it is why. If you are going on dates so you have something to do at nine o'clock instead of texting him, you are using a stranger as a nicotine patch, and the first man who is kind to you will get compared to a man you are still grieving.\n\nYou also do not owe anyone your timeline. A man worth meeting will ask once, hear \"I got out of something recently and I am taking it slow\", and carry on. The ones who make you feel ridiculous for it have told you something useful about themselves in the first ten minutes.\n\nSo go, if you can go honestly. Say early that you are not looking for anything serious yet, and mean it. Watch yourself for the tell: if a date goes well and your first thought is that you want to tell your ex about it, you are not dating yet, you are still talking to him in your head.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-b36b01ec3bd7",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278450643050854/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "dating",
-      "score": 30,
-      "grade": "D",
-      "reason": "she is reading a pet name during sex as evidence of feeling in a casual arrangement",
-      "book_chapter": "",
-      "reply": "\"Baby\" in bed is the least reliable evidence you will ever get. It is what men say when the moment is warm and a name would be too formal and too intimate at the same time. Some of them mean it. Some would call anyone that. You cannot tell from the word, and the eye contact is the same thing: it makes the sex better for him too.\n\nThe test is not in the bedroom. It is whether he is still calling you baby on a Tuesday afternoon when nobody is naked. Does he text first, does he plan the next time, does he ask about your week in a way that is not a warm up. Casual can be warm. Warm is not the same as chosen.\n\nIf you want to know where you stand, ask something concrete instead of reading the mood: are you seeing anyone else, and do you want this to stay what it is. The answer will be clearer than any pet name. And if what you actually want is more than casual, that is worth knowing now, before you spend six months decoding a word.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-0bd4a4587f52",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278230986406153/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "breakup",
-      "relationship_type": "ex",
-      "score": 29,
-      "grade": "D",
-      "reason": "an ex unblocked her on WhatsApp and she is reading two delivered ticks as a message",
-      "book_chapter": "",
-      "reply": null,
-      "review_status": "rejected",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-32265c964f6b",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278279813067937/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "dating",
-      "score": 29,
-      "grade": "D",
-      "reason": "she wants to know whether improving her appearance can move her out of a category a man put her in",
-      "book_chapter": "",
-      "reply": "Short answer: yes, a man can see you differently after a total 180. Long answer: that is not the thing you are asking about. \"Will not F\" is not a judgement about your body, it is a decision he already made about how he treats you, and a decision like that survives better hair and a new wardrobe. Men recategorise women all the time, usually when she stops behaving like someone waiting to be picked.\n\nSo do all of it, the gym, the hair, the clothes, if you want it for you. Do not do it as a campaign aimed at one man, because you will measure it by his face and you will lose. The change that actually moves a woman out of a category is rarely physical. It is her being visibly fine without him, busy, and not available on request.\n\nThe thing to watch is your own arithmetic. If you find yourself calculating how many months until he notices, stop. That is not self improvement, it is a payment plan on someone else's approval.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-6ba74c9b8949",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278032613092657/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "dating",
-      "score": 29,
-      "grade": "D",
-      "reason": "a man she knew professionally declared love and then withdrew when the practical part arrived",
-      "book_chapter": "",
-      "reply": "The speed is the thing to look at, not the withdrawal. A man does not go from \"I respect your mind\" to \"I love you and I am moving across the country\" in a few weeks because he loves faster than other people. He goes that fast because he fell for the version of himself he was in that conversation, and for being understood, which is a powerful feeling and not the same as a decision.\n\nWhen the practical part arrived, the visits, the moving, the actual life, the feeling could not carry it. That is why the change looked sudden to you and predictable to anyone outside it: the words were never the plan, they were the feeling.\n\nYou did the one thing that makes this survivable. You named your fears and your expectations and asked for clarity instead of quietly hoping. Keep doing that, because it is not the flaw that made him pull away, it is the reason you will recognise the next one quickly.\n\nThe test is the visit he said he was planning. If he comes, he is a man with a plan. If January arrives and there is always a reason, you already know what that means, and you do not need another conversation to confirm it.",
-      "review_status": "written",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-e1fde786cdf8",
-      "post_url": "https://www.facebook.com/groups/558754007547305/posts/29592188730443780/",
-      "source": "facebook-groups",
-      "group": "WOMEN ASK MEN RELATIONSHIP ADVICE",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "dating",
-      "score": 20,
-      "grade": "D",
-      "reason": "a man she has been texting for a week did not call, and she wants to send a petty text",
-      "book_chapter": "",
-      "reply": null,
-      "review_status": "rejected",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-209c832c0b99",
-      "post_url": "https://www.facebook.com/groups/1967709584124963/posts/2278388033057115/",
-      "source": "facebook-groups",
-      "group": "Women Ask Men - Honest Relationship Advice",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": "dating",
-      "relationship_type": "unknown",
-      "score": 3,
-      "grade": "D",
-      "reason": "a poll asking men what attracts them, with no situation in it",
-      "book_chapter": "",
-      "reply": null,
-      "review_status": "rejected",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": false,
-      "excluded_reason": null,
-      "unavailable_components": [
-        "problem_to_book_fit",
-        "recency"
-      ]
-    },
-    {
-      "opp_id": "opp-277d303184da",
-      "post_url": "https://www.facebook.com/groups/558754007547305/posts/29599809419681711/",
-      "source": "facebook-groups",
-      "group": "WOMEN ASK MEN RELATIONSHIP ADVICE",
-      "found_at": "2026-12-18T11:14:34+02:00",
-      "topic_class": null,
-      "relationship_type": null,
-      "score": null,
-      "grade": null,
-      "reason": null,
-      "book_chapter": null,
-      "reply": null,
-      "review_status": "excluded",
-      "publish_status": "unpublished",
-      "published_at": null,
-      "engagement": null,
-      "conversion_status": null,
-      "excluded": true,
-      "excluded_reason": "excluded: a major betrayal, which the book itself says needs a professional (matched \"had an affair\")",
-      "unavailable_components": []
-    }
-  ],
-  "sources": [
-    {
-      "name": "facebook-groups",
-      "adapter": "inbox",
-      "tier": "primary",
-      "enabled": true,
-      "status": "ok",
-      "collected": 14,
-      "new": 13,
-      "note": "Women Ask Men - Honest Relationship Advice: 4 post(s); WOMEN ASK MEN RELATIONSHIP ADVICE: 5 post(s); Rebuild and Heal: Infidelity Support: 5 post(s)",
-      "last_read_at": "2026-12-18T09:59:23+02:00"
-    },
-    {
-      "name": "interpersonal-se",
-      "adapter": "stackexchange",
-      "tier": "secondary",
-      "enabled": true,
-      "status": "ok",
-      "collected": 10,
-      "new": 0,
-      "note": "quota_remaining=291",
-      "last_read_at": "2026-12-18T09:59:23+02:00"
-    },
-    {
-      "name": "reddit-relationship_advice",
-      "adapter": "reddit",
-      "tier": "secondary",
-      "enabled": false,
-      "status": "unknown",
-      "collected": null,
-      "new": null,
-      "note": null,
-      "last_read_at": "2026-12-18T09:59:23+02:00"
-    }
-  ],
+  "engagement": {
+    "measured": 0,
+    "total": 0
+  },
   "sales": {
     "confirmed_count": null,
     "revenue": null,
@@ -479,11 +83,26 @@
     "as_of": null,
     "unavailable_reason": "no confirmed sale has been recorded from a Gumroad report"
   },
-  "errors": [],
+  "errors": {
+    "count": 0,
+    "by_kind": {}
+  },
+  "soak": {
+    "expected": null,
+    "recorded": null
+  },
   "health": {
-    "last_run_file": "2026-12-18_09596bcn.json",
-    "last_run_started": "2026-12-18T09:59:22+02:00",
-    "last_run_finished": "2026-12-18T09:59:23+02:00",
-    "primary_source_status": "ok"
-  }
+    "primary_source_status": "ok",
+    "last_run_finished": "2026-12-18T09:59:23+02:00"
+  },
+  "unavailable": [
+    "sales.confirmed_count",
+    "sales.revenue",
+    "soak.expected",
+    "soak.recorded",
+    "errors.by_kind",
+    "reports.daily",
+    "reports.weekly",
+    "engagement.by_platform"
+  ]
 }
