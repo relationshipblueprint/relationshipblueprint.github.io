@@ -2,7 +2,7 @@
    Caches the app shell and the last export. data.json is stale-while-revalidate:
    the cached copy is served immediately with headers that say so, and the network
    copy replaces it in the background. Nothing here claims the whole page works offline. */
-var CACHE = 'hunt-v1';
+var CACHE = 'hunt-v2';
 var SHELL = [
   '/hunt/',
   '/hunt/index.html',
@@ -26,6 +26,8 @@ self.addEventListener('install', function(e){
 
 self.addEventListener('activate', function(e){
   e.waitUntil((async function(){
+    /* v2: every older cache is deleted, including the v1 copy of data.json
+       that carried row-level records. An installed phone stops serving it. */
     var keys = await caches.keys();
     await Promise.all(keys.map(function(k){ return k === CACHE ? null : caches.delete(k); }));
     await self.clients.claim();
