@@ -486,4 +486,18 @@ export const articles            = [
         { slug: 'how-to-reconnect-after-an-argument', text: 'Keep reading: how to reconnect with your partner after an argument.' } ],
       products: ['workbook'],
       chapterNote: 'The book has exact phrases for the conversations people put off for years.' },
+    { slug: 'my-husband-never-says-sorry', title: 'My husband never says sorry: what to do about it', query: 'my husband never says sorry',
+      intro: 'You are not asking for a ceremony. You want one sentence that shows he knows it landed. Here is why the word gets stuck, the smaller door that usually works, and what to do when it never opens.',
+      sections: [
+        { h: 'Understand what the word costs him', p: ['For a lot of men an apology does not feel like repair, it feels like a verdict: say sorry and you are the bad husband, permanently. That is not an excuse, and it is useful to know, because it tells you he is protecting his picture of himself rather than refusing you. Ask for acknowledgement of what happened instead of the word, and the defence often drops.'] },
+        { h: 'Ask for what you actually need', p: ['"Are you going to apologize?" invites a fight about whether he has to. Say the real thing instead: "I am not asking you to say you are a bad person. I need to hear that you saw it land." That sentence asks for one small piece of recognition and leaves him his dignity, which is usually the trade that gets you somewhere.'] },
+        { h: 'Give him the words', p: ['If he has never learned how, hand him the script: "You can say: that was my fault, I saw it hurt you, and I will not do it again." Some men take it, almost gratefully, because the reason they avoid apologizing is that they do not know what a good one sounds like. A script is not cheating. It is the same reason you look up what to say before a hard talk.'] },
+        { h: 'When he deflects with "you do it too"', p: ['Do not take the bait and do not defend yourself, because that turns one hurt into a scoreboard. Say: "Maybe, and we can talk about that another time. Right now I need this one thing heard first." Then stop. Holding one topic for ten minutes is not stubbornness, it is the only way anything gets repaired.'] },
+        { h: 'The pattern, not the single miss', p: ['One missed apology is a bad night. The fourth this month is a pattern, and the pattern is what wears you down. Say it plainly: "I am not collecting evidence. I am telling you that when this goes unmentioned, I end up carrying it alone, and I am getting tired." Naming the cost, not the crime, is what a defensive man can usually hear.'] },
+        { h: 'If it never comes', p: ['You cannot make another adult apologize. What you can do is decide what you will keep living with and say so once: "I can live with a lot. I cannot live with being told it did not happen." If even that changes nothing, a couples counselor can hold the conversation with you both, and if he will not go, that refusal is information about the marriage rather than about your delivery.'] } ],
+      related: [
+        { slug: 'how-to-apologize-to-your-partner', text: 'If you are the one who owes the apology, read how to apologize so it actually lands.' },
+        { slug: 'how-to-stop-bringing-up-the-past-in-arguments', text: 'Keep reading: how to stop bringing up the past in arguments.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book has the exact words for apologies and for asking for one.' },
 ];
