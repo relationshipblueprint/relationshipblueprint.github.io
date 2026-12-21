@@ -500,4 +500,18 @@ export const articles            = [
         { slug: 'how-to-stop-bringing-up-the-past-in-arguments', text: 'Keep reading: how to stop bringing up the past in arguments.' } ],
       products: ['workbook'],
       chapterNote: 'The book has the exact words for apologies and for asking for one.' },
+    { slug: 'my-husband-prioritizes-his-friends-over-me', title: 'My husband prioritizes his friends over me: what to say', query: 'my husband prioritizes his friends over me',
+      intro: 'It is rarely the friendship itself. It is the standing Saturday that was never discussed, the phone that lights up and gets answered mid-sentence, the feeling that you are on a list and not near the top of it. Here is what to say, and what to stop saying.',
+      sections: [
+        { h: 'Name the specific thing, not the friendship', p: ['"You care more about your friends than me" is a verdict he will spend an hour disproving. Name the thing instead: "Every Saturday is already spoken for, and I am the one who plans around it. I do not want to keep doing that." One specific pattern is answerable; a general accusation is not.'] },
+        { h: 'Ask for a share of time, not for permission', p: ['You are not his mother and he does not need a permission slip. Ask like a partner: "I am not asking you to drop your friends. I am asking for one weekend a month that is ours, planned before anything else goes in the diary." A named, repeating slot is the only kind of request that survives a busy month.'] },
+        { h: 'Say the sentence under the complaint', p: ['Underneath the annoyance there is usually one line: "When the plans are always theirs, I feel like I am not on your list." Say that one. It is harder to answer with a defence than "you are always out", and it tells him what to actually fix.'] },
+        { h: 'Answer the "come with us" offer honestly', p: ['He may offer to bring you along, which is not the same thing and both of you know it. Say it kindly: "I do not want to be a guest in your weekend. I want some of the weekend to be ours." Being included is not the same as being chosen, and it is fair to say so once.'] },
+        { h: 'Ask what the leaving is doing for him', p: ['Sometimes the friends are not the problem, the house is. Ask a real question: "When you head out, is it because you need them, or because you need out?" If the answer is the second one, you are looking at something in the marriage, not at his social life, and that is a different conversation worth having.'] },
+        { h: 'If you are never on the list', p: ['You cannot compete with a good friendship, and you should not have to. What you can do is say the plain version once: "I am not asking to be everything. I am asking to be somewhere near the top sometimes." If a year of asking changes nothing, that is information about the marriage rather than a sign you asked it wrong.'] } ],
+      related: [
+        { slug: 'how-to-stop-keeping-score-in-a-relationship', text: 'Keep reading: how to stop keeping score in your relationship.' },
+        { slug: 'my-partner-works-too-much', text: 'Keep reading: what to do when your partner works too much.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book has the exact phrases for asking for time without starting a fight.' },
 ];
