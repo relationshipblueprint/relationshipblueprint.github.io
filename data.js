@@ -101,7 +101,7 @@ export const products = [
 ];
 
 export const articles            = [
-    { slug: 'how-to-apologize-to-your-partner', title: 'How to apologize to your partner so it actually lands', query: 'how to apologize to my partner',
+    { slug: 'how-to-apologize-to-your-partner', title: 'How to apologize to your partner so it actually lands', query: 'how to apologize to my partner', date: '2026-11-24',
       intro: 'A good apology is short, specific and has no "but" in it. Here is a simple way to apologize to your partner when you are nervous and want to get it right.',
       sections: [
         { h: 'Name exactly what you did', p: ['"I am sorry if you were hurt" puts the problem on their reaction. Say what you did instead: "I am sorry I interrupted you and made a joke when you were telling me something serious."'] },
@@ -114,7 +114,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to communicate better with your partner and be heard.' } ],
       products: ['workbook'],
       chapterNote: 'The book is full of exact phrases for hard conversations.' },
-    { slug: 'my-partner-ignores-me-what-to-do', title: 'My partner ignores me: what to do (and say)', query: 'partner ignores me silent treatment what to do',
+    { slug: 'my-partner-ignores-me-what-to-do', title: 'My partner ignores me: what to do (and say)', query: 'partner ignores me silent treatment what to do', date: '2026-11-24',
       intro: 'Feeling ignored hurts, and the usual reaction, pushing harder or going cold, makes it worse. Whether it is the silent treatment or plain distraction, this is a calmer way to bring it up.',
       sections: [
         { h: 'Check what "ignoring" means here', p: ['Sometimes it is distraction, tiredness or a phone. Sometimes it is avoidance. The fix is different, so get curious before you decide it is deliberate.'] },
@@ -127,7 +127,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to communicate better with your partner and be heard.' } ],
       products: ['cards'],
       chapterNote: 'The book covers phones, distraction and distance in one chapter, with scripts you can use tonight.' },
-    { slug: 'how-to-stop-fighting-with-your-partner', title: 'How to stop fighting with your partner and end the same fight for good', query: 'how to stop fighting with my partner',
+    { slug: 'how-to-stop-fighting-with-your-partner', title: 'How to stop fighting with your partner and end the same fight for good', query: 'how to stop fighting with my partner', date: '2026-11-24',
       intro: 'Couples rarely fight about the dishes. They fight about feeling unseen, unfair or alone. Here is how to break the loop.',
       sections: [
         { h: 'Spot your pattern', p: ['Most people have a default: fix it, go quiet, smooth it over or argue it. Knowing yours helps you catch it in the moment. The quiz on this site is a quick way to find out.'] },
@@ -139,7 +139,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to communicate better with your partner and be heard.' } ],
       products: ['workbook'],
       chapterNote: 'The book has a chapter on fighting fair: rules, red flags and reset tools.' },
-    { slug: 'how-to-say-it-so-your-partner-hears-you', title: 'How to say hard things so your partner can hear them', titleTag: 'How to communicate better with your partner: say hard things', query: 'how to communicate better with partner',
+    { slug: 'how-to-say-it-so-your-partner-hears-you', title: 'How to say hard things so your partner can hear them', titleTag: 'How to communicate better with your partner: say hard things', query: 'how to communicate better with partner', date: '2026-11-24',
       intro: 'The same message can start a fight or a conversation. The difference is usually in how you open it.',
       sections: [
         { h: 'Lead with what you want, not what they did wrong', p: ['"I would like us to share the evening chores more evenly" lands better than "You never help".'] },
@@ -151,7 +151,7 @@ export const articles            = [
         { slug: 'how-to-ask-your-partner-for-more-affection', text: 'Keep reading: how to ask your partner for more affection without sounding needy.' } ],
       products: ['workbook'],
       chapterNote: 'The book has a chapter on saying it so it can be heard, with ready-to-use phrases.' },
-    { slug: 'how-to-talk-about-money-with-your-partner', title: 'How to talk about money with your partner without a fight', query: 'how to talk about money with partner',
+    { slug: 'how-to-talk-about-money-with-your-partner', title: 'How to talk about money with your partner without a fight', query: 'how to talk about money with partner', date: '2026-11-24',
       intro: 'Money fights are rarely about money. They are about safety, freedom and trust. Here is a calm way to start the conversation and keep it useful.',
       sections: [
         { h: 'Pick the time, not the moment', p: ['Do not bring it up when a bill arrives or after a purchase. Ask ahead: "Can we sit down Sunday for 20 minutes and talk about money? I want us on the same page."'] },
@@ -165,7 +165,7 @@ export const articles            = [
         { slug: 'how-to-stop-fighting-with-your-partner', text: 'Keep reading: how to stop fighting with your partner and end the same fight for good.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of exact phrases for hard conversations.' },
-    { slug: 'how-to-ask-your-partner-for-more-affection', title: 'How to ask your partner for more affection without sounding needy', query: 'how to ask for more affection in a relationship',
+    { slug: 'how-to-ask-your-partner-for-more-affection', title: 'How to ask your partner for more affection without sounding needy', query: 'how to ask for more affection in a relationship', date: '2026-11-25',
       intro: 'Wanting more hugs, touch or kind words is normal. The way you ask decides whether your partner leans in or feels criticized. Here is a warmer way to say it.',
       sections: [
         { h: 'Say what you want, not what is missing', p: ['"You never touch me anymore" sounds like an attack, even when it comes from a tender place. Try the wish instead: "I would love more hugs during the day."'] },
@@ -179,7 +179,7 @@ export const articles            = [
         { slug: 'my-partner-ignores-me-what-to-do', text: 'Keep reading: what to do when your partner ignores you.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of exact phrases for hard conversations.' },
-    { slug: 'how-to-stop-yelling-at-your-partner', title: 'How to stop yelling at your partner (and what to do instead)', query: 'how to stop yelling at your partner',
+    { slug: 'how-to-stop-yelling-at-your-partner', title: 'How to stop yelling at your partner (and what to do instead)', query: 'how to stop yelling at your partner', date: '2026-11-26',
       intro: 'Yelling feels like release and works like poison: your partner hears the volume and misses the message. Here is how to catch yourself before it happens and what to say instead.',
       sections: [
         { h: 'Learn your early signs', p: ['Yelling rarely starts at full volume. Notice the build-up: a hot face, faster speech, a louder voice, repeating yourself. Catch it at a six out of ten, not a nine. The earlier you notice, the easier it is to stop.'] },
@@ -193,7 +193,7 @@ export const articles            = [
         { slug: 'how-to-apologize-to-your-partner', text: 'Keep reading: how to apologize to your partner so it actually lands.' } ],
       products: ['workbook'],
       chapterNote: 'The book has a chapter on fighting fair: rules, red flags and reset tools.' },
-    { slug: 'how-to-handle-in-laws-as-a-couple', title: 'How to handle in-laws as a couple (without turning on each other)', query: 'how to deal with in-laws as a couple',
+    { slug: 'how-to-handle-in-laws-as-a-couple', title: 'How to handle in-laws as a couple (without turning on each other)', query: 'how to deal with in-laws as a couple', date: '2026-11-27',
       intro: 'In-law stress is really a teamwork test. The couples who handle it well make the decisions together, in private, and present one calm message. Here is how.',
       sections: [
         { h: 'Each of you leads with your own family', p: ['The golden rule: you handle your parents, your partner handles theirs. A boundary lands very differently when it comes from the child they raised, and it keeps your partner out of the villain role.'] },
@@ -206,7 +206,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to communicate better with your partner and be heard.' },
         { slug: 'how-to-stop-fighting-with-your-partner', text: 'Keep reading: how to stop fighting with your partner and end the same fight for good.' } ],
       chapterNote: 'The book covers talks about family and big decisions, with exact phrases you can use.' },
-    { slug: 'how-to-reconnect-after-an-argument', title: 'How to reconnect with your partner after an argument', query: 'how to reconnect with your partner after an argument',
+    { slug: 'how-to-reconnect-after-an-argument', title: 'How to reconnect with your partner after an argument', query: 'how to reconnect with your partner after an argument', date: '2026-11-28',
       intro: 'The fight ended, but the room still feels cold. Reconnection is a skill: a few small moves in the right order bring the warmth back much faster than waiting it out.',
       sections: [
         { h: 'Let the dust settle first', p: ['Do not rush to fix it while tempers are still high. Twenty minutes, or even a night, is not avoidance if you have said when you will talk. Coming back calm beats coming back fast.'] },
@@ -220,7 +220,7 @@ export const articles            = [
         { slug: 'how-to-stop-fighting-with-your-partner', text: 'Keep reading: how to stop fighting with your partner and end the same fight for good.' } ],
       products: ['cards'],
       chapterNote: 'The book covers repair and reconnection, with phrases you can use tonight.' },
-    { slug: 'how-to-ask-your-partner-for-help-with-chores', title: 'How to ask your partner for help with chores without nagging', query: 'how to ask your partner for help with chores',
+    { slug: 'how-to-ask-your-partner-for-help-with-chores', title: 'How to ask your partner for help with chores without nagging', query: 'how to ask your partner for help with chores', date: '2026-11-29',
       intro: 'You are not asking for too much. You are asking in a way that puts your partner on the defense before the sink is even mentioned. Small changes in timing and wording get real help, without the fight.',
       sections: [
         { h: 'Pick a calm moment, not the middle of the mess', p: ['Asking while you are angrily scrubbing a pan guarantees a fight. Choose a neutral time, like after dinner or on a weekend morning, and open with the team frame: "Can we talk about how we split things around the house? I want it to feel fair to both of us."'] },
@@ -234,7 +234,7 @@ export const articles            = [
         { slug: 'how-to-stop-fighting-with-your-partner', text: 'Keep reading: how to stop fighting with your partner and end the same fight for good.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of exact phrases for asking for what you need without starting a fight.' },
-    { slug: 'how-to-talk-about-intimacy-with-your-partner', title: 'How to talk to your partner about intimacy without making it awkward', query: 'how to talk to your partner about intimacy',
+    { slug: 'how-to-talk-about-intimacy-with-your-partner', title: 'How to talk to your partner about intimacy without making it awkward', query: 'how to talk to your partner about intimacy', date: '2026-11-30',
       intro: 'Talking about closeness feels risky because it touches pride, rejection and love all at once. The couples who talk about it well treat it like any other hard topic: right moment, soft opening, honest and kind. Here is how.',
       sections: [
         { h: 'Have the talk outside the bedroom', p: ['The worst time to raise intimacy is in the moment, when a no feels like rejection and a suggestion feels like pressure. Choose a relaxed, private time with no expectation attached, like a walk or a quiet evening on the couch.'] },
@@ -248,7 +248,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['cards'],
       chapterNote: 'The book has exact phrases for the conversations couples find hardest to start.' },
-    { slug: 'my-partner-doesnt-listen-to-me', title: 'My partner doesn\'t listen to me: what is really going on (and what to say)', query: 'my partner doesn\'t listen to me',
+    { slug: 'my-partner-doesnt-listen-to-me', title: 'My partner doesn\'t listen to me: what is really going on (and what to say)', query: 'my partner doesn\'t listen to me', date: '2026-12-01',
       intro: 'Feeling unheard is exhausting, and it is rarely about ears. Most of the time the words land, but they arrive as blame, a task or a debate, so your partner defends instead of listens. Here is what is really happening on both sides, and how to get through.',
       sections: [
         { h: 'You said a feeling, they heard an accusation', p: ['You say: "I feel lonely in this relationship." They hear: "You are failing me." So they defend themselves instead of hearing you. Wrap the feeling in something they did right: "I love our evenings together, and I have been missing them. I need more of us." Same need, but now it is safe to hear.'] },
@@ -262,7 +262,7 @@ export const articles            = [
         { slug: 'my-partner-ignores-me-what-to-do', text: 'Keep reading: what to do when your partner ignores you.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers how to feel heard on both sides, with phrases you can use word for word.' },
-    { slug: 'how-to-rebuild-trust-in-a-relationship', title: 'How to rebuild trust in a relationship after it breaks', query: 'how to rebuild trust in a relationship',
+    { slug: 'how-to-rebuild-trust-in-a-relationship', title: 'How to rebuild trust in a relationship after it breaks', query: 'how to rebuild trust in a relationship', date: '2026-12-02',
       intro: 'Trust does not come back with one apology or one promise. It comes back the way it broke: in small moments, repeated. Whether you broke it or you are the one deciding to stay, here is the path that actually works.',
       sections: [
         { h: 'If you broke it: own it completely', p: ['No explaining, no "but". A real apology for broken trust sounds like: "I did this. It hurt you. I understand why you do not trust me right now." Half-apologies reset the clock to zero.'] },
@@ -276,7 +276,7 @@ export const articles            = [
         { slug: 'how-to-apologize-to-your-partner', text: 'Keep reading: how to apologize to your partner so it actually lands.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers repair conversations in depth, with exact phrases for both partners.' },
-    { slug: 'how-to-stop-bringing-up-the-past-in-arguments', title: 'How to stop bringing up the past in arguments', query: 'how to stop bringing up the past in arguments',
+    { slug: 'how-to-stop-bringing-up-the-past-in-arguments', title: 'How to stop bringing up the past in arguments', query: 'how to stop bringing up the past in arguments', date: '2026-12-03',
       intro: 'The fight starts about the dishes and ends about something from three years ago. Dragging the past in feels justified in the moment and quietly destroys every argument it touches. Here is how to stop, whichever side you are on.',
       sections: [
         { h: 'Understand why the past keeps coming up', p: ['Old hurts resurface because they were never fully resolved. The past is not ammunition, it is unfinished business. If the same old story keeps appearing in new fights, that story needs its own conversation, in calm, not in crossfire.'] },
@@ -290,7 +290,7 @@ export const articles            = [
         { slug: 'how-to-rebuild-trust-in-a-relationship', text: 'Keep reading: how to rebuild trust in a relationship after it breaks.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers how to end recurring fights, with exact phrases you can use tonight.' },
-    { slug: 'my-partner-is-always-on-their-phone', title: 'My partner is always on their phone: what to do about it', query: 'my partner is always on their phone',
+    { slug: 'my-partner-is-always-on-their-phone', title: 'My partner is always on their phone: what to do about it', query: 'my partner is always on their phone', date: '2026-12-04',
       intro: 'You are not competing with a phone, you are competing with everything on it. Snatching it or sulking never works. What works is making real life easier to choose than the screen, one small agreement at a time.',
       sections: [
         { h: 'Say what you miss, not what they do wrong', p: ['"You are always on that thing" starts a defense, not a conversation. Lead with the wish: "I miss talking to you in the evenings. Can we have some phone-free time together?" People put the phone down for an invitation, not an accusation.'] },
@@ -304,7 +304,7 @@ export const articles            = [
         { slug: 'how-to-ask-your-partner-for-more-affection', text: 'Keep reading: how to ask your partner for more affection without sounding needy.' } ],
       products: ['cards'],
       chapterNote: 'The book has exact phrases for raising the phone issue without a fight.' },
-    { slug: 'how-to-deal-with-a-jealous-partner', title: 'How to deal with a jealous partner (without a fight or a cage)', query: 'how to deal with a jealous partner',
+    { slug: 'how-to-deal-with-a-jealous-partner', title: 'How to deal with a jealous partner (without a fight or a cage)', query: 'how to deal with a jealous partner', date: '2026-12-05',
       intro: 'Jealousy is fear wearing an angry costume. Handled badly it becomes control; handled well it becomes a conversation about feeling secure. Here is how to respond, whichever side of it you are on.',
       sections: [
         { h: 'Hear the fear under the accusation', p: ['"Where were you? Who were you texting?" usually means "I am scared of losing you." Answer the fear, not just the question: "I love you, I am not going anywhere, and I want you to feel that." Reassurance reaches the place suspicion cannot.'] },
@@ -318,7 +318,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers insecurity and reassurance, with exact phrases for both partners.' },
-    { slug: 'how-to-keep-the-spark-alive', title: 'How to keep the spark alive in a long-term relationship', query: 'how to keep the spark alive in a long-term relationship',
+    { slug: 'how-to-keep-the-spark-alive', title: 'How to keep the spark alive in a long-term relationship', query: 'how to keep the spark alive in a long-term relationship', date: '2026-12-06',
       intro: 'The spark does not die because love fades. It dies because ordinary life fills every gap where closeness used to happen. The good news: closeness is built from small, repeatable moves, and you can start this week.',
       sections: [
         { h: 'Stop waiting for the spark to arrive', p: ['Early romance felt effortless because everything was new. Long love works differently: the spark is made, not found. Expecting it to appear on its own is what leaves couples feeling like roommates. Treat closeness as something you build, and it stops feeling like a loss.'] },
@@ -332,7 +332,7 @@ export const articles            = [
         { slug: 'how-to-talk-about-intimacy-with-your-partner', text: 'Keep reading: how to talk to your partner about intimacy without making it awkward.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of conversation starters and small rituals for staying close.' },
-    { slug: 'how-to-stop-being-defensive', title: 'How to stop being defensive in a relationship (and what to say instead)', query: 'how to stop being defensive in a relationship',
+    { slug: 'how-to-stop-being-defensive', title: 'How to stop being defensive in a relationship (and what to say instead)', query: 'how to stop being defensive in a relationship', date: '2026-12-07',
       intro: 'Defensiveness feels like protecting yourself. To your partner it looks like nothing they say ever lands. The habit is learnable in both directions: here is how to catch it in yourself, and how to get through to a partner who does it.',
       sections: [
         { h: 'Notice the first move: explaining', p: ['Defensiveness rarely starts with shouting. It starts with a fast explanation of why you did what you did. The moment you feel the urge to explain before you understand, that is the signal. Slow down and let one sentence of their side in before you answer.'] },
@@ -346,7 +346,7 @@ export const articles            = [
         { slug: 'my-partner-doesnt-listen-to-me', text: 'Keep reading: what to do when your partner does not listen to you.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers defensiveness and how to answer without attacking back, with exact phrases.' },
-    { slug: 'how-to-set-boundaries-with-your-partner', title: 'How to set boundaries with your partner (without it sounding like an ultimatum)', query: 'how to set boundaries with your partner',
+    { slug: 'how-to-set-boundaries-with-your-partner', title: 'How to set boundaries with your partner (without it sounding like an ultimatum)', query: 'how to set boundaries with your partner', date: '2026-12-08',
       intro: 'A boundary is not a punishment or a threat to leave. It is a clear line about what you need to stay warm and open in the relationship. Said well, it makes closeness easier, not harder.',
       sections: [
         { h: 'Start with what a boundary is not', p: ['A boundary is not "you have to stop doing that" and it is not a test your partner has to pass. It is a statement about you: what you will do, what you can accept, what you need to feel safe. That shift alone changes how it lands.'] },
@@ -360,7 +360,7 @@ export const articles            = [
         { slug: 'how-to-handle-in-laws-as-a-couple', text: 'Keep reading: how to handle in-laws as a couple without turning on each other.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers how to ask for what you need and hold a line kindly, with exact phrases.' },
-    { slug: 'how-to-make-your-partner-feel-loved', title: 'How to make your partner feel loved and appreciated', query: 'how to make your partner feel loved',
+    { slug: 'how-to-make-your-partner-feel-loved', title: 'How to make your partner feel loved and appreciated', query: 'how to make your partner feel loved', date: '2026-12-09',
       intro: 'Most people are loved far more than they feel loved. The gap is rarely the size of the love, it is the way it gets shown. These are the small, repeatable things that make a partner actually feel it, especially after years together.',
       sections: [
         { h: 'Find out what "loved" means to them', p: ['The way you want to be loved is not always the way they do. Ask plainly: "What makes you feel most loved by me? What could I do more of?" The answer is often surprisingly small and specific: a cup of tea made without asking, a text in the afternoon, being listened to without advice.'] },
@@ -374,7 +374,7 @@ export const articles            = [
         { slug: 'how-to-keep-the-spark-alive', text: 'Keep reading: how to keep the spark alive in a long-term relationship.' } ],
       products: ['cards'],
       chapterNote: 'The book is full of everyday phrases and small rituals that keep a long relationship warm.' },
-    { slug: 'how-to-support-your-partner-through-a-hard-time', title: 'How to support your partner through a hard time', query: 'how to support your partner through a hard time',
+    { slug: 'how-to-support-your-partner-through-a-hard-time', title: 'How to support your partner through a hard time', query: 'how to support your partner through a hard time', date: '2026-12-10',
       intro: 'Illness, a lost job, a death in the family, a parent who needs care: hard seasons are where a long relationship is either felt or found wanting. You do not need the right words. You need a few steady habits, and to stay after the first week.',
       sections: [
         { h: 'Ask what kind of support they want', p: ['The same question that saves ordinary arguments saves hard seasons: "Do you want me to help fix something, or do you want me to just sit with you?" Some days they need a plan, some days they need company. Asking takes ten seconds and prevents weeks of doing the wrong helpful thing.'] },
@@ -388,7 +388,7 @@ export const articles            = [
         { slug: 'my-partner-doesnt-listen-to-me', text: 'Keep reading: what to do when your partner does not listen to you.' } ],
       products: ['workbook'],
       chapterNote: 'The book has phrases for the conversations that happen when life gets hard.' },
-    { slug: 'how-to-deal-with-a-critical-partner', title: 'How to deal with a partner who criticizes you (without shutting down)', query: 'how to deal with a partner who criticizes you',
+    { slug: 'how-to-deal-with-a-critical-partner', title: 'How to deal with a partner who criticizes you (without shutting down)', query: 'how to deal with a partner who criticizes you', date: '2026-12-11',
       intro: 'After a few years together, small comments can start to feel like a running verdict: the way you load the dishwasher, the way you tell a story, the way you spend a Sunday. Here is how to hear what is fair, refuse what is not, and change the pattern if you are the one doing the criticizing.',
       sections: [
         { h: 'Separate the complaint from the delivery', p: ['A criticism often carries one fair point wrapped in an unfair tone. Try to catch the point without accepting the tone: "I hear that the kitchen matters to you. I do not want to be spoken to like that." You can take the message and still refuse the manner.'] },
@@ -402,7 +402,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers criticism and how to ask for a change without turning it into a verdict.' },
-    { slug: 'how-to-stop-keeping-score-in-a-relationship', title: 'How to stop keeping score in your relationship', query: 'keeping score in a relationship',
+    { slug: 'how-to-stop-keeping-score-in-a-relationship', title: 'How to stop keeping score in your relationship', query: 'keeping score in a relationship', date: '2026-12-12',
       intro: 'You did the dishes, so they owe you a quiet evening. They forgot the anniversary, so you get a free pass to be cold. Scorekeeping feels fair in the moment and quietly turns a marriage into an account nobody wants to be in debt to.',
       sections: [
         { h: 'Notice the ledger first', p: ['Most scorekeeping is silent: a tally of who called whose mother, who got up in the night, who apologized first. You cannot stop what you cannot see. This week, notice the moment you think "after everything I do" and treat that sentence as information, not as evidence.'] },
@@ -416,7 +416,7 @@ export const articles            = [
         { slug: 'how-to-stop-bringing-up-the-past-in-arguments', text: 'Keep reading: how to stop bringing up the past in arguments.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers fair splits and the conversations that clear old resentments.' },
-    { slug: 'my-partner-always-has-to-be-right', title: 'My partner always has to be right: what to do about it', query: 'partner always has to be right',
+    { slug: 'my-partner-always-has-to-be-right', title: 'My partner always has to be right: what to do about it', query: 'partner always has to be right', date: '2026-12-13',
       intro: 'It is never the fact itself. It is the way every disagreement ends with you conceding, apologizing, or going quiet to keep the peace. Living with someone who has to be right is exhausting, and it is changeable, if you stop arguing the facts and start naming the pattern.',
       sections: [
         { h: 'See what winning is doing for them', p: ['Being wrong feels unsafe to some people: it lands as shame, not as information. So they defend every point, even small ones. Understanding that does not excuse it. It tells you what you are dealing with, which is fear, not a debate about who remembered the appointment correctly.'] },
@@ -430,7 +430,7 @@ export const articles            = [
         { slug: 'how-to-deal-with-a-critical-partner', text: 'Keep reading: how to deal with a partner who criticizes you.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers arguments that go in circles, with phrases that break the loop.' },
-    { slug: 'how-to-talk-to-your-partner-about-their-health', title: 'How to talk to your partner about their health (without sounding like a doctor)', query: 'how to talk to your partner about their health',
+    { slug: 'how-to-talk-to-your-partner-about-their-health', title: 'How to talk to your partner about their health (without sounding like a doctor)', query: 'how to talk to your partner about their health', date: '2026-12-14',
       intro: 'You have watched the cough that will not go, the skipped checkups, the glass that has become a habit. Bringing it up is one of the kindest things a partner can do, and one of the easiest to get wrong. The trick is to lead with fear and love, not with a list of faults.',
       sections: [
         { h: 'Say why you are bringing it up', p: ['Start with the feeling behind it, not the behavior: "I am bringing this up because I love you and I am worried." A partner who hears fear can listen. A partner who hears a list of what they are doing wrong starts defending, and the conversation is over before the point lands.'] },
@@ -444,7 +444,7 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['workbook'],
       chapterNote: 'The book has phrases for the conversations that are hardest to start.' },
-    { slug: 'how-to-handle-stepchildren-as-a-couple', title: 'How to handle stepchildren as a couple (without taking sides)', query: 'how to deal with stepchildren as a couple',
+    { slug: 'how-to-handle-stepchildren-as-a-couple', title: 'How to handle stepchildren as a couple (without taking sides)', query: 'how to deal with stepchildren as a couple', date: '2026-12-15',
       intro: 'Stepfamilies do not blend by themselves. They are built slowly, by two adults who agree in private and then speak with one voice. Most of the damage in stepfamilies comes from the couple splitting, not from the children.',
       sections: [
         { h: 'Agree the rules between the two of you first', p: ['Never work out house rules in front of the kids. Decide in private: bedtime, screens, homework, what happens when a child is rude to your partner. Then the parent delivers it. A stepfamily with two adults improvising in front of children gives everyone something to play against each other.'] },
@@ -458,7 +458,7 @@ export const articles            = [
         { slug: 'how-to-set-boundaries-with-your-partner', text: 'Keep reading: how to set boundaries with your partner.' } ],
       products: ['workbook'],
       chapterNote: 'The book covers family talks and big decisions, with exact phrases you can use.' },
-    { slug: 'my-partner-works-too-much', title: 'My partner works too much: how to say it without an ultimatum', query: 'partner works too much',
+    { slug: 'my-partner-works-too-much', title: 'My partner works too much: how to say it without an ultimatum', query: 'partner works too much', date: '2026-12-16',
       intro: 'You are not asking them to give up their career. You are asking not to be the last item on a list that never ends. Said as a complaint about hours, it turns into a fight about money and ambition. Said as what it actually is, loneliness, it has a chance.',
       sections: [
         { h: 'Talk about the feeling, not the clock', p: ['"You are always at work" invites a defence about deadlines and bills. Try what is underneath: "I miss you. Most evenings I am on my own and I have stopped expecting you." A partner can argue with hours. It is much harder to argue with your loneliness.'] },
@@ -472,7 +472,7 @@ export const articles            = [
         { slug: 'my-partner-is-always-on-their-phone', text: 'Keep reading: what to do when your partner is always on their phone.' } ],
       products: ['workbook'],
       chapterNote: 'The book has exact phrases for asking for time without starting a fight about work.' },
-    { slug: 'how-to-tell-your-husband-youre-unhappy', title: 'How to tell your husband you\'re unhappy without a fight', query: 'how to tell your husband you are unhappy', titleTag: 'How to tell your husband you are unhappy, and what to say',
+    { slug: 'how-to-tell-your-husband-youre-unhappy', title: 'How to tell your husband you\'re unhappy without a fight', query: 'how to tell your husband you are unhappy', date: '2026-12-19', titleTag: 'How to tell your husband you are unhappy, and what to say',
       intro: 'You have rehearsed it in the car and dropped it again at the kitchen door. You are not trying to start a fight. You are trying to say one true thing and be heard. Here is what to say in the first thirty seconds, and what to do with each of the two ways he might answer.',
       sections: [
         { h: 'Open with one true sentence, not the whole case', p: ['Do not lead with the list. The first thirty seconds decide whether he hears you or defends himself. Try: "I am not okay, and I have not been for a while. I am not saying you are a bad husband. I need you to hear this before we try to fix anything." Then the one specific thing: "I feel like we run the week together but we are not actually together." Two or three sentences, then stop and let him speak.'] },
@@ -486,7 +486,7 @@ export const articles            = [
         { slug: 'how-to-reconnect-after-an-argument', text: 'Keep reading: how to reconnect with your partner after an argument.' } ],
       products: ['workbook'],
       chapterNote: 'The book has exact phrases for the conversations people put off for years.' },
-    { slug: 'my-husband-never-says-sorry', title: 'My husband never says sorry: what to do about it', query: 'my husband never says sorry',
+    { slug: 'my-husband-never-says-sorry', title: 'My husband never says sorry: what to do about it', query: 'my husband never says sorry', date: '2026-12-20',
       intro: 'You are not asking for a ceremony. You want one sentence that shows he knows it landed. Here is why the word gets stuck, the smaller door that usually works, and what to do when it never opens.',
       sections: [
         { h: 'Understand what the word costs him', p: ['For a lot of men an apology does not feel like repair, it feels like a verdict: say sorry and you are the bad husband, permanently. That is not an excuse, and it is useful to know, because it tells you he is protecting his picture of himself rather than refusing you. Ask for acknowledgement of what happened instead of the word, and the defence often drops.'] },
@@ -500,7 +500,7 @@ export const articles            = [
         { slug: 'how-to-stop-bringing-up-the-past-in-arguments', text: 'Keep reading: how to stop bringing up the past in arguments.' } ],
       products: ['workbook'],
       chapterNote: 'The book has the exact words for apologies and for asking for one.' },
-    { slug: 'my-husband-prioritizes-his-friends-over-me', title: 'My husband prioritizes his friends over me: what to say', query: 'my husband prioritizes his friends over me',
+    { slug: 'my-husband-prioritizes-his-friends-over-me', title: 'My husband prioritizes his friends over me: what to say', query: 'my husband prioritizes his friends over me', date: '2026-12-21',
       intro: 'It is rarely the friendship itself. It is the standing Saturday that was never discussed, the phone that lights up and gets answered mid-sentence, the feeling that you are on a list and not near the top of it. Here is what to say, and what to stop saying.',
       sections: [
         { h: 'Name the specific thing, not the friendship', p: ['"You care more about your friends than me" is a verdict he will spend an hour disproving. Name the thing instead: "Every Saturday is already spoken for, and I am the one who plans around it. I do not want to keep doing that." One specific pattern is answerable; a general accusation is not.'] },
