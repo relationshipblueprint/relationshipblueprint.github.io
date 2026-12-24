@@ -544,4 +544,19 @@ export const articles            = [
         { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
       products: ['workbook'],
       chapterNote: 'The book has the exact sentences for the conversations you keep putting off.' },
+    { slug: 'my-husband-never-asks-about-my-day', title: 'My husband never asks about my day: what to say', query: 'my husband never asks about my day', date: '2026-12-24',
+      intro: 'He is not unkind and he is not uninterested in you exactly. He just never asks. You come home with a day inside you and no one reaches for it, and after a while you stop bringing it, which is the part that quietly costs the most.',
+      sections: [
+        { h: 'Name the real thing, which is not the question', p: ['"You never ask about my day" sounds like a complaint about manners, and he will answer it like one. The thing underneath is smaller and more serious: "I want to be on your mind when we are not in the same room." Say that version. It is harder to answer with "I do ask sometimes" and much easier to answer with something real.'] },
+        { h: 'Ask for it once, in plain words, not as a test', p: ['The trap is waiting to see if he notices, then being hurt when he does not. Say it instead: "I have noticed that I am the one who asks how your day was, every day, and you do not ask me. I am not saying it to score a point. I would like you to ask." That is the whole request, and it is fair to make it out loud once.'] },
+        { h: 'If he says he does not know what to ask', p: ['This is the most common answer and it is usually honest. Give him the shape of it rather than the principle: "Ask me one thing about my day that is not logistics. It does not have to be clever. "What was the worst part of it" would do." Naming the actual question removes the guesswork, which is where most of these conversations die.'] },
+        { h: 'Ask for a ritual, not a feeling', p: ['A feeling cannot be scheduled, five minutes can. Try: "When you get in, before the post and the phone, can we have five minutes where we each say one thing about the day? I will do it too, and I will not use it to bring up anything difficult." A named slot survives a busy week. "Be more interested in me" does not.'] },
+        { h: 'If he says you do not ask him either', p: ['Do not defend yourself, check it. "That might be true. Let us both do it, then, starting tonight." If you genuinely do ask and he does not, say so without heat: "I ask you most days. I am asking for the same thing back, not for more than I give."'] },
+        { h: 'Stop being the only one who asks', p: ['If you have asked once and nothing changed, the next move is not to ask louder, it is to stop doing all the work silently and resenting it. Say what you are doing: "I am going to stop asking about your day for a week, because I have started keeping score and I do not like it. I would rather tell you that than go quiet on you." Then actually tell him about your day when you want to, without waiting to be asked. Being asked is not the only way to be known.'] },
+        { h: 'If he asks and then does not listen', p: ['That is a different problem with a different answer, and it is worth separating them. If the question comes and the answer gets a phone screen, the issue is attention rather than curiosity, and it is worth naming on its own: "You asked, and then you were somewhere else. I would rather have two real minutes than ten like that."'] } ],
+      related: [
+        { slug: 'my-partner-doesnt-listen-to-me', text: 'Keep reading: what to do when your partner does not listen to you.' },
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
+      products: ['cards'],
+      chapterNote: 'The book has a daily check-in that makes this a habit instead of a request.' },
 ];
