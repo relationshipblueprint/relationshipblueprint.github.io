@@ -604,4 +604,19 @@ export const articles            = [
         { slug: 'how-to-talk-about-money-with-your-partner', text: 'Keep reading: how to talk about money with your partner without a fight.' } ],
       products: ['workbook'],
       chapterNote: 'The book has a chapter on decisions, money and who gets consulted.' },
+    { slug: 'my-husband-wont-come-to-family-events', title: 'My husband won\'t come to family events with me: what to say', query: 'my husband won\'t come to family events with me', date: '2026-12-28',
+      intro: 'You are not asking for a party. You are asking not to walk into a room alone, make the small talk alone and answer for him alone. That is the thing to say, and it is not the thing most of us say.',
+      sections: [
+        { h: 'Separate the event from what it means to you', p: ['"You never come with me" sounds like a complaint about a diary. The real sentence is: "When I walk in alone I spend the first hour explaining where you are." Say that instead. It names the cost accurately, and it gives him something specific to answer rather than a general accusation about his sociability.'] },
+        { h: 'Ask for a number, not for enthusiasm', p: ['He does not have to enjoy it. He has to come to some of it. Propose a number: "Four a year. You pick which four, and I will not complain about the ones you skip." A countable arrangement is the only version of this that can be kept. "Make an effort" cannot be measured, so it becomes an argument about what effort means.'] },
+        { h: 'If he says your family is exhausting', p: ['Do not defend them and do not agree too fast. Try: "They probably are. I am not asking you to like them. I am asking you to be next to me for two hours, twice a year, at the ones that matter." Then concede something real, because he is not wrong about everything: "If your mother starts on the house, we leave. I will say we have to go."'] },
+        { h: 'Go alone on purpose, and say so', p: ['There is a difference between being left to go alone and choosing it. Say it out loud: "I am going to my cousin\'s on Saturday. I am not asking you this time. I would rather go on my own than spend the week before managing your mood about it." That is not a punishment and it is not surrender. It is you refusing to make your whole social life conditional on his willingness.'] },
+        { h: 'When it is the one that matters', p: ['A wedding, a funeral, a hospital visit, a parent\'s last years. For these, say the plain thing: "This is one of the few that matters to me. If you are not there, I will remember it." No guilt beyond that sentence, and no repeating it every day until Saturday. He has been told what it is worth.'] },
+        { h: 'Ask the question you have been avoiding', p: ['If he skips everything, including the ones that matter, and will not say why, ask it once, in daylight: "Is it them, or is it that you do not want to be next to me?" The answer may be uncomfortable and it may be about him rather than you. Either way it is more useful than another Saturday of guessing from the car park.'] },
+        { h: 'The limit', p: ['You can accept a partner who dislikes parties and comes to four things a year. You cannot build a life with someone who is absent from every room you care about and calls it your problem for minding. Say it once, without drama: "I am not going to keep going to these alone and pretending it is fine. It is not fine." What he does with that is the answer, and it is a better answer than anything he says.'] } ],
+      related: [
+        { slug: 'how-to-handle-in-laws-as-a-couple', text: 'Keep reading: how to handle in-laws as a couple without turning on each other.' },
+        { slug: 'how-to-set-boundaries-with-your-partner', text: 'Keep reading: how to set boundaries with your partner.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book has the exact words for the conversations that keep getting postponed.' },
 ];
