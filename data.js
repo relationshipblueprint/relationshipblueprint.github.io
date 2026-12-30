@@ -634,4 +634,19 @@ export const articles            = [
         { slug: 'how-to-set-boundaries-with-your-partner', text: 'Keep reading: how to set boundaries with your partner.' } ],
       products: ['workbook'],
       chapterNote: 'The book has a chapter on dividing the work nobody wants to do.' },
+    { slug: 'how-to-say-no-to-your-partner', title: 'How to say no to your partner without a fight', query: 'how to say no to your partner without a fight', date: '2026-12-30',
+      intro: 'Most fights about the word no are not about the no. They are about the three reasons you gave, which he then answered one by one. Here is how to refuse one thing without turning it into a case you have to win.',
+      sections: [
+        { h: 'Decide which no you mean before you open your mouth', p: ['There are three, and they need different sentences: no to the thing, no to the timing, no forever. "I do not want to go" and "I do not want to go on Friday" are not the same answer, and mixing them is how a small refusal becomes a row about your attitude. Pick one and say that one. If you are not sure, say so: "I am not saying never. I am saying not this weekend."'] },
+        { h: 'Give one reason at most', p: ['Every reason you list becomes a thing he can negotiate with. "I am tired, I have work, and your brother is rude to me" invites three separate counter-offers. Say: "I am not coming on Saturday." Then, if you want, one reason: "I am worn out." One sentence, and then stop. Silence after a no is not rudeness, it is the end of the request.'] },
+        { h: 'Do not offer a substitute you do not mean', p: ['"Not Saturday, but maybe next week" said to soften the moment becomes a promise you will resent keeping. Only offer the alternative if you would genuinely do it: "I am not coming Saturday. I would come the weekend after, if that helps." If it does not help, say nothing and let the no stand on its own.'] },
+        { h: 'When he pushes, repeat the same words', p: ['The second time is where most people either give in or escalate. Do neither. Use the same sentence, in the same tone: "I heard you. The answer is still no." Repeating yourself is not cold, it is clear. Adding new arguments signals that the decision is still open, and that is what turns a no into a negotiation that runs until midnight.'] },
+        { h: 'If he takes it personally', p: ['Name the difference out loud: "I am saying no to Saturday. I am not saying no to you." Then do not spend the evening proving it. A refusal that comes with an apology for existing teaches him that your no is an injury, and you will pay for it every time you need one.'] },
+        { h: 'The three that are hardest', p: ['Sex: "Not tonight. I am not angry with you, I am not well, and I will tell you when I am." His family: "I am not going this time. You go, and I will not make it a thing." Money: "No, not for that. I am not going to agree to it this month." Short, specific, and no essay attached. The essay is what gives him something to argue with.'] },
+        { h: 'If no is never allowed', p: ['A partner who can hear a no is a partner. One who treats every refusal as a crisis, sulks for days, or makes you pay for it later is telling you something that a better-worded sentence will not fix. Say it once, plainly: "I have noticed that I am afraid to say no to you. That is not how I want to live." That sentence is not a fight. It is the thing the fight has been about all along.'] } ],
+      related: [
+        { slug: 'how-to-set-boundaries-with-your-partner', text: 'Keep reading: how to set boundaries with your partner.' },
+        { slug: 'how-to-say-it-so-your-partner-hears-you', text: 'Keep reading: how to say hard things so your partner can hear them.' } ],
+      products: ['workbook'],
+      chapterNote: 'The book has a chapter on saying no, and on what to do when the answer is not accepted.' },
 ];
